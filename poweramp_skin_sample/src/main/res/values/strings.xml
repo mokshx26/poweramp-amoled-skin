@@ -118,9 +118,9 @@
     <string name="skin_passage">Passage</string>
     <string name="skin_passage_description">Minimal slate-dark player with circular album art and clean floating controls.</string>
     <string name="skin_noir">NOIR AMOLED</string>
-    <string name="skin_noir_description">True black AMOLED theme with transparent playback controls and album-art ambience.</string>
+    <string name="skin_noir_description">Pure AMOLED black with a restrained, minimal white and grey interface.</string>
     <string name="skin_proxima">Proxima</string>
-    <string name="skin_proxima_description">Centered alternative player layout with a clean plain seekbar.</string>
-    <string name="skin_proxima_layout">Centered alternative layout</string>
-    <string name="skin_proxima_seekbar">Plain seekbar</string>
+    <string name="skin_proxima_description">Large album art with a live blurred artwork backdrop across the player and library.</string>
+    <string name="skin_proxima_layout">Blended player layout</string>
+    <string name="skin_proxima_lists">Blurred library background</string>
 </resources>
