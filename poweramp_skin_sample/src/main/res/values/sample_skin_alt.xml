@@ -34,6 +34,8 @@
 
     <!-- Separate Proxima skin theme: inherits the stable dark Passage base, then applies layout overlays from skins.xml. -->
     <style name="ProximaSkin" parent="SampleSkin">
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_MainListWidget</item>
+        <item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_ListMilkEffect</item>
     </style>
 
 </resources>
