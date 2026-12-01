@@ -32,12 +32,6 @@
             overlapStyle="@style/Proxima_Blended"
             checkedByDefault="true"
         />
-        <option
-            key="proxima_blended_lists"
-            name="@string/skin_proxima_lists"
-            overlapStyle="@style/Proxima_BlendedLists"
-            checkedByDefault="true"
-        />
     </skin>
     <skin
         name="@string/skin_riot"
