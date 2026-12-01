@@ -130,6 +130,19 @@
         <!-- BlendedLists is an overlap theme; explicitly restore readable library track labels. -->
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_small">@style/AmyReadableTrackTitle_scene_small</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1">@style/AmyReadableTrackTitle_scene_1</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1_small">@style/AmyReadableTrackTitle_scene_1_small</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed">@style/AmyReadableTrackTitle_scene_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1_zoomed">@style/AmyReadableTrackTitle_scene_1_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid">@style/AmyReadableTrackTitle_scene_grid</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1">@style/AmyReadableTrackTitle_scene_grid_1</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt">@style/AmyReadableTrackTitle_scene_grid_1_alt</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_zoomed">@style/AmyReadableTrackTitle_scene_grid_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_zoomed">@style/AmyReadableTrackTitle_scene_grid_1_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt_zoomed">@style/AmyReadableTrackTitle_scene_grid_1_alt_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header">@style/AmyReadableTrackTitle_scene_header</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1">@style/AmyReadableTrackTitle_scene_header_1</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_header">@style/Proxima_BlendedLists_ItemTrackAAImage_scene_header</item>
 		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_BlendedLists_MilkViewEffect</item>
 
