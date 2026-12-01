@@ -6,6 +6,7 @@
         description="@string/skin_passage_description"
         style="@style/SampleSkin"
         forceGlobalOptions="true"
+        allowNewPadding="true"
     />
 
     <skin
@@ -14,6 +15,7 @@
         description="@string/skin_noir_description"
         style="@style/NoirSkin"
         forceGlobalOptions="true"
+        allowNewPadding="true"
     />
 
     <skin
@@ -22,6 +24,7 @@
         description="@string/skin_proxima_description"
         style="@style/ProximaSkin"
         forceGlobalOptions="true"
+        allowNewPadding="true"
     >
         <option
             key="proxima_blended_player"
