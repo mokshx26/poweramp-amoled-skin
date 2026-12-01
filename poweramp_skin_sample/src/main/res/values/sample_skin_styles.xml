@@ -25,6 +25,9 @@
         <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F7FA</item>
         <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F7FA</item>
         <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
+        <!-- Keep library track labels readable on the dark base theme. -->
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
 		<item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
 
 		<item name="com.maxmpz.audioplayer:corners_popup">2dp</item>
