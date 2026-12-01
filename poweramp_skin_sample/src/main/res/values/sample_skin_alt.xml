@@ -32,4 +32,8 @@
 	</style>
 
 
+    <!-- Separate Proxima skin theme: inherits the stable dark Passage base, then applies layout overlays from skins.xml. -->
+    <style name="ProximaSkin" parent="SampleSkin">
+    </style>
+
 </resources>
