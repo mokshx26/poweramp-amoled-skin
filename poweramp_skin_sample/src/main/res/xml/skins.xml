@@ -39,4 +39,12 @@
             checkedByDefault="true"
         />
     </skin>
+    <skin
+        name="@string/skin_riot"
+        author="@string/skin_author"
+        description="@string/skin_riot_description"
+        style="@style/RiotSkin"
+        forceGlobalOptions="true"
+        allowNewPadding="true"
+    />
 </skins>
