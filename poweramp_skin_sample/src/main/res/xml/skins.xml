@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<skins targetBuild="1037" verification="true">
+<skins targetBuild="1035" verification="true">
     <skin
         name="@string/skin_passage"
         author="@string/skin_author"
