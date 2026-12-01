@@ -7,6 +7,8 @@
 	     Poweramp styles/attributes/values start with "com.maxmpz.audioplayer:", otherwise syntax is the standard Android xml resource syntax
 	 -->
 	<style name="SampleSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#B8C0D4</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#0B0D14</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E60B0D14</item>
         <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B30B0D14</item>
