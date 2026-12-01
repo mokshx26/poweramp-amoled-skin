@@ -29,15 +29,15 @@
 
     <!-- Lower and cap the player artwork size while preserving the square AA ratio. -->
     <style name="Onyx_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
-        <item name="com.maxmpz.audioplayer:aaMaxSize">300dp</item>
-        <item name="com.maxmpz.audioplayer:aaMarginTop">24dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingTop">8dp</item>
+        <item name="com.maxmpz.audioplayer:aaMaxSize">320dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginTop">52dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingTop">12dp</item>
     </style>
 
     <!-- A restrained translucent glass rim around the square artwork. -->
     <style name="Onyx_ItemTrackAAImage_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">
         <item name="android:background">@drawable/onyx_art_glass_frame</item>
-        <item name="android:padding">6dp</item>
+        <item name="android:padding">10dp</item>
     </style>
 
     <style name="Onyx_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
