@@ -123,4 +123,6 @@
     <string name="skin_proxima_description">Immersive edge-to-edge artwork with a soft, live blurred backdrop.</string>
     <string name="skin_proxima_layout">Blended player layout</string>
     <string name="skin_proxima_lists">Blurred library background</string>
+    <string name="skin_riot">Riot</string>
+    <string name="skin_riot_description">Electric-blue accents, deep navy pill controls and a dark textured player.</string>
 </resources>
