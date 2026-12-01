@@ -127,6 +127,9 @@
 	     the backgrounds of the header labels and buttons, and the background effect of the lists. We repeat here only the
 	     items which point to our templates -->
 	<style name="Proxima_BlendedLists" parent="com.maxmpz.audioplayer:ActivityTheme_Black_BlendedLists">
+        <!-- BlendedLists is an overlap theme; explicitly restore readable library track labels. -->
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_header">@style/Proxima_BlendedLists_ItemTrackAAImage_scene_header</item>
 		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_BlendedLists_MilkViewEffect</item>
 
