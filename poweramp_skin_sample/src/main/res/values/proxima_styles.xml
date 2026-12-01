@@ -143,6 +143,17 @@
 
     <style name="Proxima_MainListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
         <item name="com.maxmpz.audioplayer:listMilkMode">mainAA</item>
+        <item name="com.maxmpz.audioplayer:listSubstyle">@style/Proxima_MainListSubstyle</item>
+        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">280</item>
+    </style>
+    <style name="Proxima_MainListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle">
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">1.5</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-4.5</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">1.0</item>
+        <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
+        <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">0.96</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">0.72</item>
     </style>
     <style name="Proxima_ListMilkEffect" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_BlendedLists">
         <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.3</item>
