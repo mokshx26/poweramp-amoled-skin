@@ -1,5 +1,5 @@
 <resources>
-	<string name="app_name">Poweramp v3 Skin Sample</string>
+	<string name="app_name">Passage • NOIR • Proxima</string>
 
 	<string name="start_with_sample_skin">Start Poweramp\nwith Sample Skin</string>
 	<string name="start_with_sample_aaa_skin">Start Poweramp\nwith Sample Skin Alternative Layout</string>
@@ -114,4 +114,13 @@
 	<string name="successfully_verified_excl">Successfully verified!</string>
 	<string name="skin_verification">Skin Verification</string>
 	<string name="verification_in_process">Verification in process...</string>
+
+    <string name="skin_passage">Passage</string>
+    <string name="skin_passage_description">Minimal slate-dark player with circular album art and clean floating controls.</string>
+    <string name="skin_noir">NOIR AMOLED</string>
+    <string name="skin_noir_description">True black AMOLED theme with transparent playback controls and album-art ambience.</string>
+    <string name="skin_proxima">Proxima</string>
+    <string name="skin_proxima_description">Centered alternative player layout with a clean plain seekbar.</string>
+    <string name="skin_proxima_layout">Centered alternative layout</string>
+    <string name="skin_proxima_seekbar">Plain seekbar</string>
 </resources>
