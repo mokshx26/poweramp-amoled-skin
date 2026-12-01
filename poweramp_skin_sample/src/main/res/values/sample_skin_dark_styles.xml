@@ -2,7 +2,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
 
     <style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
-        <!-- True AMOLED Black Surfaces -->
+        <!-- True AMOLED Black & Dark Surfaces -->
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0000000</item>
         <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#CC050505</item>
@@ -18,8 +18,13 @@
         <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
 
-        <!-- Dynamic Album Art Ambience Overlay (Deep AMOLED Tint) -->
-        <item name="com.maxmpz.audioplayer:colorShade">#B3000000</item>
+        <!-- Remove Solid Circles Around Playback Buttons -->
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F2F2F2</item>
+
+        <!-- Subtle Album Art Ambience Overlay -->
+        <item name="com.maxmpz.audioplayer:colorShade">#BF000000</item>
 
         <!-- Pure Black Navbar & System Bars -->
         <item name="android:navigationBarColor">#FF000000</item>
@@ -42,9 +47,12 @@
         <item name="com.maxmpz.audioplayer:colorTextDisabled">#505050</item>
         <item name="com.maxmpz.audioplayer:colorTextDisabledSecondary">#404040</item>
 
-        <!-- Minimal Seekbar, Borders & Artwork Corners -->
+        <!-- Seekbar, Strokes & Corners -->
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F2F2F2</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F2F2F2</item>
         <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:colorStroke">#1F1F1F</item>
+        <item name="com.maxmpz.audioplayer:colorStroke">#1A1A1A</item>
         <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">12dp</item>
         <item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
     </style>
