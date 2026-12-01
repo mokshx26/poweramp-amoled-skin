@@ -77,8 +77,17 @@
 	<style name="Proxima_Blended_ListSubstyle" parent="com.maxmpz.audioplayer:Blended_ListSubstyle">
 		<!-- The cover height, of the screen height. The cover gets smaller if the controls below don't fit -->
 		<item name="com.maxmpz.audioplayer:aaItemHeightPercent">75%</item>
+        <item name="com.maxmpz.audioplayer:aaPosAnimTime">420</item>
+        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
 		<!-- Where the fade starts, of the cover height. The fade ends at the cover bottom -->
 		<item name="com.maxmpz.audioplayer:aaBlendedFadeStart">70%</item>
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">3.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-8.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">3.0</item>
+        <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
+        <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">0.82</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
 	</style>
 
 	<!-- The cover -->
@@ -144,16 +153,17 @@
     <style name="Proxima_MainListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
         <item name="com.maxmpz.audioplayer:listMilkMode">mainAA</item>
         <item name="com.maxmpz.audioplayer:listSubstyle">@style/Proxima_MainListSubstyle</item>
-        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">280</item>
+        <item name="com.maxmpz.audioplayer:aaPosAnimTime">420</item>
+        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
     </style>
     <style name="Proxima_MainListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle">
-        <item name="com.maxmpz.audioplayer:aaMaxXRotation">1.5</item>
-        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-4.5</item>
-        <item name="com.maxmpz.audioplayer:aaMaxZRotation">1.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">3.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-8.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">3.0</item>
         <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
         <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
-        <item name="com.maxmpz.audioplayer:aaMaxScale">0.96</item>
-        <item name="com.maxmpz.audioplayer:aaDenseFactor">0.72</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">0.82</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
     </style>
     <style name="Proxima_ListMilkEffect" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_BlendedLists">
         <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.3</item>
