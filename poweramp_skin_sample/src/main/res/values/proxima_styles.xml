@@ -30,7 +30,7 @@
 
 	     NOTE: keep TopListWidget pointing to a listSubstyle derived from Blended_ListSubstyle as the final value. If an option
 	     applied later or a globalOptions mapping replaces it, the Blended cover gets zero height -->
-	<style name="Proxima_Blended_Base" parent="com.maxmpz.audioplayer:ActivityTheme_White_BlendedLayout">
+	<style name="Proxima_Blended_Base" parent="com.maxmpz.audioplayer:ActivityTheme_Black_BlendedLayout">
 		<item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_Blended_TopListWidget</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Proxima_Blended_ItemTrackAAImage_scene_aa</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Proxima_Blended_ItemTrackTitle_scene_aa</item>
@@ -54,6 +54,7 @@
 
 	<!-- The main screen list. Its listSubstyle defines the cover size and the fade -->
 	<style name="Proxima_Blended_TopListWidget" parent="com.maxmpz.audioplayer:Blended_TopListWidget">
+		<item name="com.maxmpz.audioplayer:listMilkMode">mainAA</item>
 		<item name="com.maxmpz.audioplayer:listSubstyle">@style/Proxima_Blended_ListSubstyle</item>
 	</style>
 	<style name="Proxima_Blended_ListSubstyle" parent="com.maxmpz.audioplayer:Blended_ListSubstyle">
