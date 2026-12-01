@@ -34,7 +34,7 @@
 		<item name="com.maxmpz.audioplayer:navigationBarBg">#FF000000</item>
 		<item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
 		<item name="android:windowLightNavigationBar" tools:targetApi="26">false</item>
-		<item name="windowLightNavigationBar" tools:targetApi="26">false</item>
+		<item name="android:windowLightNavigationBar" tools:targetApi="26">false</item>
 		<item name="android:navigationBarDividerColor" tools:targetApi="28">#0000</item>
 		<item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
 
