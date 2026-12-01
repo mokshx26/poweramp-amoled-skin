@@ -118,54 +118,6 @@
 	</style>
 
 
-	<!-- ================ Blended Lists ================
-	     The image of a list header ends at the header labels and fades into the list background. The labels and buttons
-	     are below the image, on the list background.
-	     Doesn't depend on Blended and works in any orientation.
-
-	     ActivityTheme_Black_BlendedLists (Base_BlendedLists) changes the header image style, the header size, the colors and
-	     the backgrounds of the header labels and buttons, and the background effect of the lists. We repeat here only the
-	     items which point to our templates -->
-	<style name="Proxima_BlendedLists" parent="com.maxmpz.audioplayer:ActivityTheme_Black_BlendedLists">
-        <!-- BlendedLists is an overlap theme; explicitly restore readable library track labels. -->
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_Text">@style/ItemTrackTitle_Text</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackLine2_Text">@style/ItemTrackLine2_Text</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_small">@style/AmyReadableTrackTitle_scene_small</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1">@style/AmyReadableTrackTitle_scene_1</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1_small">@style/AmyReadableTrackTitle_scene_1_small</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed">@style/AmyReadableTrackTitle_scene_zoomed</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1_zoomed">@style/AmyReadableTrackTitle_scene_1_zoomed</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid">@style/AmyReadableTrackTitle_scene_grid</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1">@style/AmyReadableTrackTitle_scene_grid_1</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt">@style/AmyReadableTrackTitle_scene_grid_1_alt</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_zoomed">@style/AmyReadableTrackTitle_scene_grid_zoomed</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_zoomed">@style/AmyReadableTrackTitle_scene_grid_1_zoomed</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt_zoomed">@style/AmyReadableTrackTitle_scene_grid_1_alt_zoomed</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header">@style/AmyReadableTrackTitle_scene_header</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1">@style/AmyReadableTrackTitle_scene_header_1</item>
-		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_header">@style/Proxima_BlendedLists_ItemTrackAAImage_scene_header</item>
-		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_BlendedLists_MilkViewEffect</item>
-
-		<!-- The header with the image is higher by this size, so the image keeps its size above the labels.
-		     The default is @com.maxmpz.audioplayer:dimen/BlendedLists_headerArtExtraSize, which is smaller in landscape -->
-		<!--<item name="com.maxmpz.audioplayer:headerArtExtraSize">64dp</item>-->
-
-		<!-- Our skin shows the background under the header buttons (see ItemHeaderButtonsBg_scene_header in sample_skin_styles.xml).
-		     The buttons are not over the image anymore, so we restore the Poweramp style, which hides it -->
-		<item name="com.maxmpz.audioplayer:ItemHeaderButtonsBg_scene_header">@com.maxmpz.audioplayer:style/ItemHeaderButtonsBg_scene_header</item>
-	</style>
-
-	<!-- The header image -->
-	<style name="Proxima_BlendedLists_ItemTrackAAImage_scene_header" parent="com.maxmpz.audioplayer:BlendedLists_ItemTrackAAImage_scene_header">
-		<!-- Where the fade starts, of the image height. The fade ends at the image bottom -->
-		<!--<item name="com.maxmpz.audioplayer:aaBlendedLocalFadeStart">40%</item>-->
-	</style>
-
-	<!-- The background effect of the lists. The header image fades into it -->
-	<style name="Proxima_BlendedLists_MilkViewEffect" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_BlendedLists">
-	</style>
 
 
     <style name="Proxima_MainListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
@@ -183,7 +135,7 @@
         <item name="com.maxmpz.audioplayer:aaMaxScale">0.82</item>
         <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
     </style>
-    <style name="Proxima_ListMilkEffect" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_BlendedLists">
+    <style name="Proxima_ListMilkEffect" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_List">
         <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.3</item>
         <item name="com.maxmpz.audioplayer:aaBlurPinLight">0.35</item>
         <item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
