@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
-	<!-- Here we just reuse Poweramp dark skin. Real skin will redefine styles, probably, based on its own light version of the skin (e.g. here - sample_skin) -->
-	<style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
-	</style>
+    <!-- NOIR AMOLED uses the stable Poweramp black base theme. -->
+    <style name="NoirSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E6000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B3000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#080808</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#161616</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#99000000</item>
+        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">8dp</item>
+        <!-- Poweramp's supported album-art blur background pipeline; users can still disable it in Background settings. -->
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Noir_TopListWidget</item>
+        <item name="com.maxmpz.audioplayer:aaEffectBlendedMain">@style/Noir_Blended_MilkEffect</item>
+    </style>
 
+    <style name="Noir_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+        <item name="com.maxmpz.audioplayer:listMilkMode">mainAA</item>
+    </style>
+
+    <style name="Noir_Blended_MilkEffect" parent="com.maxmpz.audioplayer:Blended_MilkEffect_Black">
+    </style>
 </resources>
