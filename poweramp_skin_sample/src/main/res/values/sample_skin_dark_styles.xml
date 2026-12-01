@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
 
-    <style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+    <style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
         <!-- True AMOLED Black & Dark Surfaces -->
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0000000</item>
@@ -18,7 +18,7 @@
         <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
 
-        <!-- Remove Solid Circles Around Playback Buttons -->
+        <!-- Clean Minimal Playback Controls -->
         <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F2F2F2</item>
@@ -47,7 +47,7 @@
         <item name="com.maxmpz.audioplayer:colorTextDisabled">#505050</item>
         <item name="com.maxmpz.audioplayer:colorTextDisabledSecondary">#404040</item>
 
-        <!-- Seekbar, Strokes & Corners -->
+        <!-- Plain Seekbar, Strokes & Corners -->
         <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
         <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F2F2F2</item>
         <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F2F2F2</item>
