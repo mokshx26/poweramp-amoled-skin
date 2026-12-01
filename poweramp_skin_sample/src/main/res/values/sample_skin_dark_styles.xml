@@ -27,16 +27,17 @@
 
     <style name="Onyx_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
         <item name="com.maxmpz.audioplayer:listSubstyle">@style/Onyx_ListSubstyle</item>
-        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">280</item>
+        <item name="com.maxmpz.audioplayer:aaPosAnimTime">420</item>
+        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
     </style>
     <style name="Onyx_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle">
-        <item name="com.maxmpz.audioplayer:aaMaxXRotation">1.5</item>
-        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-4.5</item>
-        <item name="com.maxmpz.audioplayer:aaMaxZRotation">1.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">3.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-8.0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">3.0</item>
         <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
         <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
-        <item name="com.maxmpz.audioplayer:aaMaxScale">0.96</item>
-        <item name="com.maxmpz.audioplayer:aaDenseFactor">0.72</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">0.82</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
     </style>
 
 </resources>
