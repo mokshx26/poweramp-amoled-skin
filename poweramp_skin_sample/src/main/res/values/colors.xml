@@ -1,56 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<!--
-  POWERAMP — NOIR
-  AMOLED palette for Poweramp v3 skin (sample_skin_dark_styles.xml).
 
-  Notes:
-  - red/green/blue are kept for Gradle / skins.xml compatibility
-    (e.g. iconTint="@color/green" in xml/skins.xml).
-  - Skin theme items reference these via @color/ or hex literals in styles.
--->
 <resources xmlns:android="http://schemas.android.com/apk/res/android">
-
-	<!-- Legacy sample colors (do not remove — referenced by skins.xml option iconTints) -->
 	<color name="red">#f00</color>
 	<color name="green">#0f0</color>
 	<color name="blue">#00f</color>
-
-	<!-- ========== NOIR surfaces ========== -->
-	<!-- Primary background: true AMOLED black -->
-	<color name="noir_bg">#000000</color>
-	<!-- Secondary background -->
-	<color name="noir_bg_secondary">#050505</color>
-	<!-- Elevated surfaces / sheets / popups -->
-	<color name="noir_elevated">#101010</color>
-	<!-- Subtle elevated alpha (lists, mini surfaces) -->
-	<color name="noir_elevated_alpha">#14101010</color>
-	<!-- Player button / collapsed control surface -->
-	<color name="noir_control_bg">#00000000</color>
-	<!-- Deep dark translucent AMOLED overlay over AA blur / solid AA base -->
-	<color name="noir_aa_overlay">#E0000000</color>
-	<!-- Slightly softer translucent navbar / sheet scrim -->
-	<color name="noir_scrim">#CC000000</color>
-
-	<!-- ========== NOIR text / icons ========== -->
-	<color name="noir_text_primary">#F2F2F2</color>
-	<color name="noir_text_secondary">#888888</color>
-	<color name="noir_text_disabled">#505050</color>
-	<color name="noir_icon_primary">#F2F2F2</color>
-	<color name="noir_icon_less_contrast">#888888</color>
-
-	<!-- ========== NOIR chrome ========== -->
-	<color name="noir_navbar">#000000</color>
-	<color name="noir_navbar_translucent">#E0000000</color>
-	<color name="noir_statusbar">#000000</color>
-	<color name="noir_divider">#2A2A2A</color>
-	<color name="noir_stroke">#2A2A2A</color>
-	<color name="noir_selection">#1FFFFFFF</color>
-	<color name="noir_playing_mark">#1A1A1A</color>
-
-	<!-- ========== NOIR seek / progress ========== -->
-	<color name="noir_seek_unplayed">#333333</color>
-	<color name="noir_seek_played">#F2F2F2</color>
-	<color name="noir_seek_thumb">#F2F2F2</color>
-	<color name="noir_seekbar_line">#333333</color>
-
 </resources>
+
