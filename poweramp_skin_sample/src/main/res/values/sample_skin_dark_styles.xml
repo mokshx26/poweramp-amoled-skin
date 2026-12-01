@@ -3,10 +3,10 @@
     <!-- NOIR AMOLED uses the stable Poweramp black base theme. -->
     <style name="NoirSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E6000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B3000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgLight">#080808</item>
-        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#161616</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#FF000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#FF000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#000000</item>
         <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
         <item name="com.maxmpz.audioplayer:colorShade">#99000000</item>
         <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
@@ -20,6 +20,23 @@
         <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
         <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">12dp</item>
         <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">8dp</item>
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Onyx_TopListWidget</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+    </style>
+
+    <style name="Onyx_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+        <item name="com.maxmpz.audioplayer:listSubstyle">@style/Onyx_ListSubstyle</item>
+        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">280</item>
+    </style>
+    <style name="Onyx_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle">
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">1.5</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-4.5</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">1.0</item>
+        <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
+        <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">0.96</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">0.72</item>
     </style>
 
 </resources>
