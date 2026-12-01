@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<skins targetBuild="1003" verification="true">
+<skins targetBuild="1037" verification="true">
     <skin
         name="@string/skin_passage"
         author="@string/skin_author"
@@ -24,15 +24,15 @@
         forceGlobalOptions="true"
     >
         <option
-            key="proxima_alt_centered"
+            key="proxima_blended_player"
             name="@string/skin_proxima_layout"
-            overlapStyle="@style/SampleSkin_Alt_Centered"
+            overlapStyle="@style/Proxima_Blended"
             checkedByDefault="true"
         />
         <option
-            key="proxima_plain_seekbar"
-            name="@string/skin_proxima_seekbar"
-            overlapStyle="@com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar"
+            key="proxima_blended_lists"
+            name="@string/skin_proxima_lists"
+            overlapStyle="@style/Proxima_BlendedLists"
             checkedByDefault="true"
         />
     </skin>
