@@ -1,30 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
 
-    <style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
-        <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#99050505</item>
-        <item name="com.maxmpz.audioplayer:colorBgLight">#101010</item>
-        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#1A1A1A</item>
-        <item name="com.maxmpz.audioplayer:colorBgInverse">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorShade">#99000000</item>
-        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
-        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
-        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
-        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F2F2F2</item>
-        <item name="android:textColorPrimary">#F2F2F2</item>
-        <item name="android:textColorSecondary">#888888</item>
-        <item name="android:textColorTertiary">#707070</item>
-        <item name="com.maxmpz.audioplayer:colorIconPrimary">#F2F2F2</item>
-        <item name="com.maxmpz.audioplayer:colorOnAABg">#F2F2F2</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F2F2F2</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F2F2F2</item>
-        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">12dp</item>
-        <item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
-    </style>
+<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
+	<!-- Here we just reuse Poweramp dark skin. Real skin will redefine styles, probably, based on its own light version of the skin (e.g. here - sample_skin) -->
+	<style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+	</style>
 
 </resources>
