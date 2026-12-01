@@ -103,6 +103,9 @@
 
 	<!-- The background effect of the main screen. The cover fades into it -->
 	<style name="Proxima_Blended_MilkEffect" parent="com.maxmpz.audioplayer:Blended_MilkEffect_Black">
+		<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.3</item>
+		<item name="com.maxmpz.audioplayer:aaBlurPinLight">0.35</item>
+		<item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
 	</style>
 
 
