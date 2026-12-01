@@ -1,8 +1,314 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  POWERAMP — NOIR (dark skin)
+  Drop-in replacement for poweramp_skin_sample/.../sample_skin_dark_styles.xml
 
-<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
-	<!-- Here we just reuse Poweramp dark skin. Real skin will redefine styles, probably, based on its own light version of the skin (e.g. here - sample_skin) -->
+  Parent stays Poweramp's ActivityTheme_Black (required by the v3 skin SDK:
+  skin styles must extend default Poweramp styles).
+
+  Namespace rules (from official poweramp_skin_sample):
+  - Poweramp theme attributes / style refs use the com.maxmpz.audioplayer: prefix.
+  - Standard Android / AppCompat attributes (android:*, colorPrimary, colorAccent,
+    colorControl*) stay unprefixed.
+  - Child styles always parent the matching com.maxmpz.audioplayer:* style.
+
+  styles.xml (launcher AppTheme) is intentionally untouched.
+-->
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	tools:ignore="ResourceCycle, NewApi">
+
+	<!-- =====================================================================
+	     Main dark skin theme (xml/skins.xml → style / darkMode = SampleSkinDark)
+	     ===================================================================== -->
 	<style name="SampleSkinDark" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+
+		<!-- ==================================================================
+		     System bars — pure AMOLED black, dark icons
+		     ================================================================== -->
+		<item name="android:windowBackground">@color/noir_bg</item>
+		<item name="android:statusBarColor">@color/noir_statusbar</item>
+		<item name="com.maxmpz.audioplayer:statusBarBg">@color/noir_statusbar</item>
+		<!-- Poweramp documents #FF000001 for OEMs that ignore pure black -->
+		<item name="android:navigationBarColor">#FF000000</item>
+		<item name="com.maxmpz.audioplayer:navigationBarBg">#FF000000</item>
+		<item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+		<item name="android:windowLightNavigationBar" tools:targetApi="26">false</item>
+		<item name="windowLightNavigationBar" tools:targetApi="26">false</item>
+		<item name="android:navigationBarDividerColor" tools:targetApi="28">#0000</item>
+		<item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+
+		<!-- ==================================================================
+		     Global text / icon hierarchy
+		     ================================================================== -->
+		<item name="android:textColorPrimary">@color/noir_text_primary</item>
+		<item name="android:textColorSecondary">@color/noir_text_secondary</item>
+		<item name="android:textColorTertiary">@color/noir_text_secondary</item>
+		<item name="android:textColorPrimaryInverse">@color/noir_text_primary</item>
+
+		<item name="com.maxmpz.audioplayer:colorIconPrimary">@color/noir_icon_primary</item>
+		<item name="com.maxmpz.audioplayer:colorIconPrimaryForced">@color/noir_icon_primary</item>
+		<item name="com.maxmpz.audioplayer:colorIconInverse">@color/noir_icon_primary</item>
+		<item name="com.maxmpz.audioplayer:colorIconInverseForced">@color/noir_icon_primary</item>
+		<item name="com.maxmpz.audioplayer:colorIconLessContrast">@color/noir_icon_less_contrast</item>
+		<item name="com.maxmpz.audioplayer:colorIconDisabled">@color/noir_text_disabled</item>
+
+		<item name="com.maxmpz.audioplayer:colorTextDisabled">@color/noir_text_disabled</item>
+		<item name="com.maxmpz.audioplayer:colorTextDisabledSecondary">@color/noir_text_disabled</item>
+
+		<!-- AppCompat theme attrs (unprefixed) -->
+		<item name="colorPrimary">@color/noir_text_primary</item>
+		<item name="colorAccent">@color/noir_text_primary</item>
+		<item name="colorControlNormal">@color/noir_text_primary</item>
+		<item name="colorControlActivated">@color/noir_text_primary</item>
+		<item name="colorControlHighlight">#3FFFFFFF</item>
+
+		<!-- ==================================================================
+		     Surfaces / library cohesion
+		     ================================================================== -->
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">@color/noir_bg</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">@color/noir_elevated_alpha</item>
+		<item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgLight">@color/noir_elevated</item>
+		<item name="com.maxmpz.audioplayer:colorBgCheckedLight">@color/noir_elevated</item>
+		<item name="com.maxmpz.audioplayer:colorBgPositive">@color/noir_elevated</item>
+		<item name="com.maxmpz.audioplayer:colorBgHelp">@color/noir_elevated</item>
+		<item name="com.maxmpz.audioplayer:colorBgHelpEnd">@color/noir_elevated</item>
+
+		<item name="com.maxmpz.audioplayer:colorStroke">@color/noir_stroke</item>
+		<item name="com.maxmpz.audioplayer:colorStrokeHelp">@color/noir_divider</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrast">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrastRipple">?com.maxmpz.audioplayer:colorLessContrast</item>
+		<item name="com.maxmpz.audioplayer:colorSeparator">@color/noir_divider</item>
+		<item name="com.maxmpz.audioplayer:colorSeparatorLight">@color/noir_divider</item>
+		<item name="com.maxmpz.audioplayer:colorShade">@color/noir_scrim</item>
+		<item name="com.maxmpz.audioplayer:colorItemPlayingMark">@color/noir_playing_mark</item>
+		<item name="com.maxmpz.audioplayer:colorFrsSelectionBg">@color/noir_selection</item>
+		<item name="com.maxmpz.audioplayer:colorFrsSelectionBgPressed">#33FFFFFF</item>
+		<item name="com.maxmpz.audioplayer:colorFrsSelectionBgRipple">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:colorPlaybackRipple">#66FFFFFF</item>
+
+		<!-- Track meta / header labels -->
+		<item name="com.maxmpz.audioplayer:colorTrackMeta">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:colorTrackNum">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:colorMetaInfo">@color/noir_text_secondary</item>
+
+		<!-- On-album-art / header label text -->
+		<item name="com.maxmpz.audioplayer:colorOnAABg">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:ItemTrack_scene_header_textColor">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:ItemTrack_labels_scene_grid_textColor">@color/noir_text_primary</item>
+
+		<!-- Remove solid pill/chip backgrounds behind titles & meta
+		     (Poweramp text_bg_alpha_rounded uses ?colorTextBgAlpha) -->
+		<item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_lineBackground">#0000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_lineBackground">#0000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackMeta_scene_header_w_meta_background">#0000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrack_labels_scene_grid_lineBackground">#0000</item>
+		<item name="com.maxmpz.audioplayer:meta_info_bg">#0000</item>
+
+		<!-- ==================================================================
+		     Bottom navbar — pure black sheet + clean light icons
+		     ================================================================== -->
+		<item name="com.maxmpz.audioplayer:colorBgNavbar">@color/noir_navbar</item>
+		<item name="com.maxmpz.audioplayer:colorBgTransparentNavbar">@color/noir_navbar_translucent</item>
+		<item name="com.maxmpz.audioplayer:colorNavbarIcons">@color/noir_icon_primary</item>
+		<item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:navbar_elevation">0dp</item>
+		<item name="com.maxmpz.audioplayer:Navbar">@style/Noir_Navbar</item>
+		<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/Noir_Navbar_scene_navbar_1line_sheet</item>
+		<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/Noir_Navbar_scene_navbar_2lines</item>
+
+		<!-- ==================================================================
+		     Playback controls — clean minimal icons, no solid black discs
+		     ================================================================== -->
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverse">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverseChecked">@color/noir_elevated</item>
+
+		<item name="com.maxmpz.audioplayer:TopPlay">@style/Noir_TopPlay</item>
+		<item name="com.maxmpz.audioplayer:TopPause">@style/Noir_TopPause</item>
+		<item name="com.maxmpz.audioplayer:TopPrevCat">@style/Noir_TopPrevCat</item>
+		<item name="com.maxmpz.audioplayer:TopNextCat">@style/Noir_TopNextCat</item>
+		<item name="com.maxmpz.audioplayer:TopRw">@style/Noir_TopRw</item>
+		<item name="com.maxmpz.audioplayer:TopFf">@style/Noir_TopFf</item>
+		<item name="com.maxmpz.audioplayer:TopRw_scene_playing">@style/Noir_TopRw_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:TopFf_scene_playing">@style/Noir_TopFf_scene_playing</item>
+
+		<!-- ==================================================================
+		     Seekbar / waveseek — thin bar, clean played vs unplayed
+		     ================================================================== -->
+		<item name="com.maxmpz.audioplayer:colorSeekbarBg">@color/noir_seek_unplayed</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">@color/noir_seek_played</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">@color/noir_seek_thumb</item>
+		<item name="com.maxmpz.audioplayer:colorBgSeekbarLine">@color/noir_seekbar_line</item>
+		<item name="com.maxmpz.audioplayer:colorWaveseekTint">#0000</item>
+
+		<!-- ==================================================================
+		     Track title & artist — floating typography, no pill backgrounds
+		     ================================================================== -->
+		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Noir_ItemTrackTitle_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Noir_ItemTrackLine2_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa_playing">@style/Noir_ItemTrackTitle_scene_aa_playing</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa_playing">@style/Noir_ItemTrackLine2_scene_aa_playing</item>
+		<item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Noir_TopMetaInfo</item>
+		<item name="com.maxmpz.audioplayer:TopMetaInfoLabel">@style/Noir_TopMetaInfoLabel</item>
+
+		<!-- ==================================================================
+		     Dynamic album-art ambience (closest SDK-supported approach)
+
+		     Poweramp natively blurs AA into the Milk background (listMilkMode
+		     stays enabled — we do NOT set "none"). Third-party skins cannot run
+		     runtime palette-extraction code; supported levers are:
+		       1) keep native AA blur on,
+		       2) tune aaBlur* / aaEffect* parameters,
+		       3) set the solid AA base (colorAABgColor) to a deep dark
+		          translucent AMOLED overlay (#E0000000) so artwork bleed stays
+		          subtle while the screen remains predominantly black.
+		     ================================================================== -->
+		<item name="com.maxmpz.audioplayer:colorAABgColor">@color/noir_aa_overlay</item>
+		<item name="com.maxmpz.audioplayer:colorDraggedBg">#A0000000</item>
+		<item name="com.maxmpz.audioplayer:aaAllowBgGradientForList">true</item>
+		<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.40</item>
+		<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.25</item>
+		<item name="com.maxmpz.audioplayer:aaBlurScaleSize">8</item>
+		<item name="com.maxmpz.audioplayer:aaBlurPinLight">0.15</item>
+		<item name="com.maxmpz.audioplayer:aaBlurLighten">0</item>
+		<item name="com.maxmpz.audioplayer:aaBlurDarken">0.15</item>
+		<item name="com.maxmpz.audioplayer:aaEffectReadable">@style/Noir_AaEffectReadable</item>
+		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Noir_AaEffectList</item>
+
+	</style>
+
+	<!-- =====================================================================
+	     Child styles — every parent is a real Poweramp style
+	     ===================================================================== -->
+
+	<!-- Bottom navbar: solid AMOLED black (icons themed via colorNavbarIcons) -->
+	<style name="Noir_Navbar" parent="com.maxmpz.audioplayer:Navbar">
+		<item name="android:background">@color/noir_navbar</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_Navbar_scene_navbar_1line_sheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">
+		<item name="android:background">@color/noir_navbar</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_Navbar_scene_navbar_2lines" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">
+		<item name="android:background">@color/noir_navbar</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<!-- Main play: no solid disc behind the glyph -->
+	<style name="Noir_TopPlay" parent="com.maxmpz.audioplayer:TopPlay">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<!-- Pause: stock TopPause uses ?colorBgInverse solid circle — remove it -->
+	<style name="Noir_TopPause" parent="com.maxmpz.audioplayer:TopPause">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopPrevCat" parent="com.maxmpz.audioplayer:TopPrevCat">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopNextCat" parent="com.maxmpz.audioplayer:TopNextCat">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopRw" parent="com.maxmpz.audioplayer:TopRw">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopFf" parent="com.maxmpz.audioplayer:TopFf">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopRw_scene_playing" parent="com.maxmpz.audioplayer:TopRw_scene_playing">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopFf_scene_playing" parent="com.maxmpz.audioplayer:TopFf_scene_playing">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<!-- Floating track title on main screen (scene_aa): no pill, clean type -->
+	<style name="Noir_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+		<item name="android:textColor">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_ItemTrackTitle_scene_aa_playing" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa_playing">
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+		<item name="android:textColor">@color/noir_text_primary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<!-- Artist / album (line2) on main screen: secondary floating type -->
+	<style name="Noir_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+		<item name="android:textColor">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_ItemTrackLine2_scene_aa_playing" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa_playing">
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+		<item name="android:textColor">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<!-- Meta chip on main screen: no solid background -->
+	<style name="Noir_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+
+	<style name="Noir_TopMetaInfoLabel" parent="com.maxmpz.audioplayer:TopMetaInfoLabel">
+		<item name="android:textColor">@color/noir_text_secondary</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">@color/noir_text_secondary</item>
+	</style>
+
+	<!-- AA blur readability effects (lyrics / lists): push blur darker so
+	     artwork color bleeds subtly while text stays high-contrast -->
+	<style name="Noir_AaEffectReadable">
+		<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.35</item>
+		<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.15</item>
+		<item name="com.maxmpz.audioplayer:aaBlurScaleSize">8</item>
+		<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+		<item name="com.maxmpz.audioplayer:aaBlurLighten">0</item>
+		<item name="com.maxmpz.audioplayer:aaBlurDarken">0.12</item>
+	</style>
+
+	<style name="Noir_AaEffectList">
+		<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.30</item>
+		<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.20</item>
+		<item name="com.maxmpz.audioplayer:aaBlurScaleSize">4</item>
+		<item name="com.maxmpz.audioplayer:aaBlurPinLight">0.12</item>
+		<item name="com.maxmpz.audioplayer:aaBlurLighten">0</item>
+		<item name="com.maxmpz.audioplayer:aaBlurDarken">0.10</item>
 	</style>
 
 </resources>
