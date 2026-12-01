@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Riot: electric-blue accents, deep navy controls and a black textured canvas. -->
+    <style name="RiotSkin" parent="SampleSkin">
+        <item name="android:windowBackground">@drawable/riot_background</item>
+        <item name="android:textColorPrimary">#F4F8FF</item>
+        <item name="android:textColorSecondary">#AAB9D8</item>
+
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#05060C</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F205060C</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#E605060C</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#090D35</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#111A63</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#05060C</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#B3050716</item>
+        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
+
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#080D58</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#182A91</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5FAFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#445B75</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#C8F4FF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#335B9DBA</item>
+
+        <item name="com.maxmpz.audioplayer:corners_navbar">28dp</item>
+        <item name="com.maxmpz.audioplayer:corners_popup">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium_plus">20dp</item>
+        <item name="com.maxmpz.audioplayer:corners_searchbar">22dp</item>
+        <item name="com.maxmpz.audioplayer:corners_mini">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_large">24dp</item>
+        <item name="com.maxmpz.audioplayer:corners_small">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">22dp</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">18dp</item>
+
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/RiotTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/RiotTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:Navbar">@style/RiotNavbar</item>
+    </style>
+
+    <style name="RiotTrackTitle" parent="ReadableTrackTitle">
+        <item name="android:textColor">#F4F8FF</item>
+    </style>
+
+    <style name="RiotTrackLine2" parent="ReadableTrackLine2">
+        <item name="android:textColor">#B7C8E8</item>
+    </style>
+
+    <style name="RiotNavbar" parent="com.maxmpz.audioplayer:Navbar">
+        <item name="android:background">#080D58</item>
+    </style>
+</resources>
