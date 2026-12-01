@@ -18,11 +18,8 @@
         <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F5F5</item>
         <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F5F5</item>
         <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">12dp</item>
         <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">8dp</item>
-        <!-- Poweramp's supported album-art blur background pipeline; users can still disable it in Background settings. -->
-        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Noir_TopListWidget</item>
-        <item name="com.maxmpz.audioplayer:aaEffectBlendedMain">@style/Noir_Blended_MilkEffect</item>
     </style>
 
     <style name="Noir_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
