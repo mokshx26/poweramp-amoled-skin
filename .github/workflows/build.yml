@@ -2,7 +2,7 @@ name: Build Poweramp Skin APK
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, 'amy/**' ]
   workflow_dispatch:
 
 jobs:
