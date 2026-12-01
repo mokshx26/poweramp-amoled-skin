@@ -6,7 +6,7 @@
 
 	     The styles here are templates. Each one derives from the Poweramp style which the built-in Light skin uses for the same
 	     element and adds nothing to it, so both options look as the built-in ones. Add your items to the style of the element you want to change.
-	     For a dark skin, derive from the ActivityTheme_Black_* styles where the parent here is an ActivityTheme_White_* one.
+	     For a dark skin, derive from the ActivityTheme_Black_* styles where the parent here is an ActivityTheme_Black_* one.
 
 	     See reference_resources/values/styles-blended.xml and styles-blended-lists.xml for the parent styles -->
 
@@ -114,7 +114,7 @@
 	     ActivityTheme_Black_BlendedLists (Base_BlendedLists) changes the header image style, the header size, the colors and
 	     the backgrounds of the header labels and buttons, and the background effect of the lists. We repeat here only the
 	     items which point to our templates -->
-	<style name="Proxima_BlendedLists" parent="com.maxmpz.audioplayer:ActivityTheme_White_BlendedLists">
+	<style name="Proxima_BlendedLists" parent="com.maxmpz.audioplayer:ActivityTheme_Black_BlendedLists">
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_header">@style/Proxima_BlendedLists_ItemTrackAAImage_scene_header</item>
 		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_BlendedLists_MilkViewEffect</item>
 
