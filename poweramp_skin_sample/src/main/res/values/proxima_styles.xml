@@ -31,6 +31,23 @@
 	     NOTE: keep TopListWidget pointing to a listSubstyle derived from Blended_ListSubstyle as the final value. If an option
 	     applied later or a globalOptions mapping replaces it, the Blended cover gets zero height -->
 	<style name="Proxima_Blended_Base" parent="com.maxmpz.audioplayer:ActivityTheme_Black_BlendedLayout">
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">#0B0D14</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E60B0D14</item>
+		<item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B30B0D14</item>
+		<item name="com.maxmpz.audioplayer:colorBgLight">#131722</item>
+		<item name="com.maxmpz.audioplayer:colorBgCheckedLight">#1D2333</item>
+		<item name="com.maxmpz.audioplayer:colorAABgColor">#0B0D14</item>
+		<item name="com.maxmpz.audioplayer:colorShade">#880B0D14</item>
+		<item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5F7FA</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F7FA</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F7FA</item>
+		<item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
+
 		<item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_Blended_TopListWidget</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Proxima_Blended_ItemTrackAAImage_scene_aa</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Proxima_Blended_ItemTrackTitle_scene_aa</item>
