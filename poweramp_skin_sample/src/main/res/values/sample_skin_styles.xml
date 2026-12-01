@@ -7,6 +7,28 @@
 	     Poweramp styles/attributes/values start with "com.maxmpz.audioplayer:", otherwise syntax is the standard Android xml resource syntax
 	 -->
 	<style name="SampleSkin" parent="com.maxmpz.audioplayer:style/Base_ActivityTheme_Default">
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#0C0F16</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E60C0F16</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B30C0F16</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#151A24</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#1E2533</item>
+        <item name="com.maxmpz.audioplayer:colorBgInverse">#0C0F16</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#0C0F16</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#88000000</item>
+        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5F7FA</item>
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#9AA3B2</item>
+        <item name="android:textColorTertiary">#7A8494</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorOnAABg">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#0A0C12</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E60A0C12</item>
         <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#990A0C12</item>
