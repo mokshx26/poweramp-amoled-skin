@@ -5,7 +5,7 @@
         <!-- True AMOLED Black & Dark Surfaces -->
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#CC050505</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#99050505</item>
         <item name="com.maxmpz.audioplayer:colorBgLight">#101010</item>
         <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#1A1A1A</item>
         <item name="com.maxmpz.audioplayer:colorBgPositive">#1A1A1A</item>
@@ -14,7 +14,10 @@
         <item name="com.maxmpz.audioplayer:colorItemPlayingMark">#141414</item>
         <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
 
-        <!-- Remove Text Pills & Grey Control Boxes -->
+        <!-- Blended Header & Transparent Pill Overlays -->
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_lineBackground">#00000000</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_lineBackground">#00000000</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackMeta_scene_header_w_meta_background">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
 
@@ -23,8 +26,8 @@
         <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F2F2F2</item>
 
-        <!-- Subtle Album Art Ambience Overlay -->
-        <item name="com.maxmpz.audioplayer:colorShade">#BF000000</item>
+        <!-- Album Art Ambience Overlay (Blended Glow) -->
+        <item name="com.maxmpz.audioplayer:colorShade">#99000000</item>
 
         <!-- Pure Black Navbar & System Bars -->
         <item name="android:navigationBarColor">#FF000000</item>
