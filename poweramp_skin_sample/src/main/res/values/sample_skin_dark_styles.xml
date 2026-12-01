@@ -22,10 +22,4 @@
         <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">8dp</item>
     </style>
 
-    <style name="Noir_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
-        <item name="com.maxmpz.audioplayer:listMilkMode">mainAA</item>
-    </style>
-
-    <style name="Noir_Blended_MilkEffect" parent="com.maxmpz.audioplayer:Blended_MilkEffect_Black">
-    </style>
 </resources>
