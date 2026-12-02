@@ -25,10 +25,12 @@
         <item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Onyx_ItemTrackAAImage_scene_aa</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Onyx_TopMetaInfo</item>
     </style>
 
     <!-- Lower and cap the player artwork size while preserving the square AA ratio. -->
     <style name="Onyx_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
+        <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
         <item name="com.maxmpz.audioplayer:aaMaxSize">320dp</item>
         <item name="com.maxmpz.audioplayer:aaMarginTop">52dp</item>
         <item name="com.maxmpz.audioplayer:aaPaddingTop">12dp</item>
@@ -55,4 +57,7 @@
         <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
     </style>
 
+    <style name="Onyx_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+    </style>
 </resources>
