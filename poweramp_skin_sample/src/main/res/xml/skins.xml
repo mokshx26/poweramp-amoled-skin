@@ -4,7 +4,7 @@
         name="@string/skin_passage"
         author="@string/skin_author"
         description="@string/skin_passage_description"
-        style="@style/SampleSkin"
+        style="@style/SilkSkin"
         forceGlobalOptions="true"
         allowNewPadding="true"
     />
