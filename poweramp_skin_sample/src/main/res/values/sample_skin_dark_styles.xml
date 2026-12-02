@@ -53,6 +53,7 @@
     </style>
 
     <style name="Onyx_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+        <item name="com.maxmpz.audioplayer:listMilkMode">none</item>
         <item name="com.maxmpz.audioplayer:listSubstyle">@style/Onyx_ListSubstyle</item>
         <item name="com.maxmpz.audioplayer:aaPosAnimTime">420</item>
         <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
