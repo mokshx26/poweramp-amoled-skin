@@ -111,7 +111,7 @@
     <style name="Onyx_HideArtworkControl">
         <item name="android:visibility">gone</item>
     </style>
-    <style name="Onyx_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">
+    <style name="Onyx_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackTitle_scene_aa">
         <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
         <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
         <item name="android:layout_gravity">center_horizontal</item>
@@ -119,7 +119,7 @@
         <item name="android:textColor">#F5F5F5</item>
         <item name="android:textStyle">bold</item>
     </style>
-    <style name="Onyx_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
+    <style name="Onyx_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackLine2_scene_aa">
         <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
         <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
         <item name="android:layout_gravity">center_horizontal</item>
