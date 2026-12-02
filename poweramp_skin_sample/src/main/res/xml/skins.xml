@@ -14,7 +14,7 @@
         author="@string/skin_author"
         description="@string/skin_noir_description"
         style="@style/NoirSkin"
-        forceGlobalOptions="true"
+        forceGlobalOptions="false"
         allowNewPadding="true"
     />
 
