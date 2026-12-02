@@ -25,14 +25,7 @@
         style="@style/ProximaSkin"
         forceGlobalOptions="true"
         allowNewPadding="true"
-    >
-        <option
-            key="proxima_blended_player"
-            name="@string/skin_proxima_layout"
-            overlapStyle="@style/Proxima_Blended"
-            checkedByDefault="true"
-        />
-    </skin>
+    />
     <skin
         name="@string/skin_riot"
         author="@string/skin_author"
