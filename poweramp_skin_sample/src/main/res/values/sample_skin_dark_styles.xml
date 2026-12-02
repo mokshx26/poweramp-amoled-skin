@@ -41,6 +41,7 @@
         <item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
         <item name="com.maxmpz.audioplayer:navbar_marginLR">30dp</item>
         <item name="com.maxmpz.audioplayer:navbar_marginB">10dp</item>
+        <item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/merge_onyx_volume</item>
         <item name="com.maxmpz.audioplayer:TopListWidget">@style/Onyx_TopListWidget</item>
         <item name="com.maxmpz.audioplayer:TopAABounds">@style/Onyx_TopAABounds</item>
         <item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Onyx_ItemTrackAAImage_scene_aa</item>
@@ -125,6 +126,21 @@
         <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
         <item name="android:textColor">#9E9E9E</item>
         <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="Onyx_VolumeKnob" parent="SampleSkin_mainLinearVolumeKnob_horiz">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginLeft">48dp</item>
+        <item name="android:layout_marginRight">48dp</item>
+        <item name="android:layout_marginBottom">68dp</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="com.maxmpz.audioplayer:labelBackground">@null</item>
+        <item name="android:textColor">#00000000</item>
     </style>
 
     <style name="Onyx_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
