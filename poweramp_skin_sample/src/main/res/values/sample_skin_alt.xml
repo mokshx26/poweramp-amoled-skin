@@ -36,6 +36,12 @@
     <style name="ProximaSkin" parent="SampleSkin">
         <item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_MainListWidget</item>
         <item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_ListMilkEffect</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Proxima_TopMetaInfo</item>
+    </style>
+
+    <!-- Metadata stays legible without the opaque sample-skin pill behind the format label. -->
+    <style name="Proxima_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
     </style>
 
 </resources>
