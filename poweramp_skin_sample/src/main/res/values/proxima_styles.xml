@@ -30,7 +30,7 @@
 
 	     NOTE: keep TopListWidget pointing to a listSubstyle derived from Blended_ListSubstyle as the final value. If an option
 	     applied later or a globalOptions mapping replaces it, the Blended cover gets zero height -->
-	<style name="Proxima_Blended_Base" parent="SampleSkin">
+	<style name="Proxima_Blended_Base" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
         <!-- Apply the SDK Blended appearance directly in the base skin theme.
              Poweramp ignores selectable skin options until the skin is verified. -->
         <item name="com.maxmpz.audioplayer:blendedLayoutSelected">true</item>
@@ -159,7 +159,5 @@
         <item name="com.maxmpz.audioplayer:aaBlurPinLight">0.35</item>
         <item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
     </style>
-
-yle>
 
 </resources>
