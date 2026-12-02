@@ -2,4 +2,30 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
     <!-- The SDK's Blended player layout is portrait-only; disable it in landscape. -->
     <style name="Proxima_Blended" />
+
+    <!-- Landscape fallback: Blended is portrait-only on Poweramp 1035. -->
+    <style name="ProximaSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#B8C0D4</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#0B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F20B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#E60B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#151A25</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#20283A</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#0B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#99070A10</item>
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_MainListWidget</item>
+        <item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_ListMilkEffect</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Proxima_TopMetaInfo</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:corners_navbar">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_popup">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium_plus">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_searchbar">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_mini">8dp</item>
+        <item name="com.maxmpz.audioplayer:corners_large">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_small">6dp</item>
+    </style>
 </resources>
