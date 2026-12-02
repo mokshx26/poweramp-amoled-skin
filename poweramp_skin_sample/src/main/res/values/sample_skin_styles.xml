@@ -28,6 +28,20 @@
         <!-- Keep library track labels readable on the dark base theme. -->
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_small">@style/SilkTrackTitle_scene_small</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed">@style/SilkTrackTitle_scene_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid">@style/SilkTrackTitle_scene_grid</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_zoomed">@style/SilkTrackTitle_scene_grid_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header">@style/SilkTrackTitle_scene_header</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1">@style/SilkTrackTitle_scene_header_1</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_small">@style/SilkTrackLine2_scene_small</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed">@style/SilkTrackLine2_scene_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid">@style/SilkTrackLine2_scene_grid</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed">@style/SilkTrackLine2_scene_grid_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header">@style/SilkTrackLine2_scene_header</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1">@style/SilkTrackLine2_scene_header_1</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Silk_ItemTrackTitle_scene_aa</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Silk_ItemTrackLine2_scene_aa</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_small">@style/AmyReadableTrackTitle_scene_small</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1">@style/AmyReadableTrackTitle_scene_1</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1_small">@style/AmyReadableTrackTitle_scene_1_small</item>
@@ -969,5 +983,31 @@
     <style name="Silk_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
         <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
     </style>
+
+
+    <!-- Silk: explicit readable labels for the circular player artwork scene. -->
+    <style name="Silk_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">
+        <item name="android:textColor">#F1F7F5</item>
+        <item name="android:visibility">visible</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+    </style>
+    <style name="Silk_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
+        <item name="android:textColor">#A7BCB8</item>
+        <item name="android:visibility">visible</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+    </style>
+    <!-- Silk list scene labels retain SDK geometry while forcing the intended readable colors. -->
+    <style name="SilkTrackTitle_scene_small" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_small"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackTitle_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackTitle_scene_grid" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackTitle_scene_grid_zoomed" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_zoomed"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackTitle_scene_header" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_header"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackTitle_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackLine2_scene_small" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_small"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackLine2_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackLine2_scene_grid" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackLine2_scene_grid_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackLine2_scene_header" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
+    <style name="SilkTrackLine2_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
 
 </resources>
