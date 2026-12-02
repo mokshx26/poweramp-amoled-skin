@@ -77,6 +77,10 @@
 
 		<!-- The background of the main screen -->
 		<item name="com.maxmpz.audioplayer:aaEffectBlendedMain">@style/Proxima_Blended_MilkEffect</item>
+        <item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_ListMilkEffect</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Proxima_TopMetaInfo</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
 
 		<!-- Our skin scales the cover while playing (see ItemTrackAAImage_scene_aa_playing in sample_skin_styles.xml).
 		     The Blended cover is not scaled, so we restore the Poweramp style here -->
