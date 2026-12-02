@@ -46,7 +46,7 @@
 		<item name="com.maxmpz.audioplayer:corners_popup">2dp</item>
 		<item name="com.maxmpz.audioplayer:corners_medium">4dp</item>
 		<item name="com.maxmpz.audioplayer:corners_medium_plus">4dp</item>
-		<item name="com.maxmpz.audioplayer:corners_searchbar">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_searchbar">4dp</item>
 		<item name="com.maxmpz.audioplayer:corners_mini">0dp</item>
 		<item name="com.maxmpz.audioplayer:corners_large">8dp</item>
 		<item name="com.maxmpz.audioplayer:corners_small">1dp</item>
