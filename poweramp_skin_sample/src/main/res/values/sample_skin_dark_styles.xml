@@ -62,9 +62,9 @@
         <item name="com.maxmpz.audioplayer:TopWaveseekLayout">@style/Onyx_TopWaveseekLayout</item>
         <item name="com.maxmpz.audioplayer:TopWaveseekLayout_extraLayout">@layout/merge_onyx_seekbar</item>
         <item name="com.maxmpz.audioplayer:TopTrackElapsed">@style/Onyx_TopTrackElapsed</item>
-        <item name="com.maxmpz.audioplayer:TopTrackElapsed_scene_playing">@style/Onyx_TopTrackElapsed</item>
+        <item name="com.maxmpz.audioplayer:TopTrackElapsed_scene_playing">@style/Onyx_TopTrackElapsed_scene_playing</item>
         <item name="com.maxmpz.audioplayer:TopTrackDuration">@style/Onyx_TopTrackDuration</item>
-        <item name="com.maxmpz.audioplayer:TopTrackDuration_scene_playing">@style/Onyx_TopTrackDuration</item>
+        <item name="com.maxmpz.audioplayer:TopTrackDuration_scene_playing">@style/Onyx_TopTrackDuration_scene_playing</item>
         <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Onyx_TopMetaInfo</item>
         <item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Onyx_TopMetaInfoLayout</item>
         <item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Onyx_TopSubAAButtons</item>
@@ -259,7 +259,17 @@
         <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
         <item name="android:layout_marginTop">4dp</item>
     </style>
+    <style name="Onyx_TopTrackElapsed_scene_playing" parent="@style/AAA_TopTrackElapsed_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
     <style name="Onyx_TopTrackDuration" parent="@style/AAA_TopTrackDuration">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+    <style name="Onyx_TopTrackDuration_scene_playing" parent="@style/AAA_TopTrackDuration_scene_playing">
         <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
         <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
         <item name="android:layout_marginTop">4dp</item>
