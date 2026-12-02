@@ -15,7 +15,6 @@
         <item name="com.maxmpz.audioplayer:colorNavbarIcons">@color/onyx_navbar_icons</item>
         <item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">#787878</item>
         <item name="com.maxmpz.audioplayer:colorPrimary">@color/onyx_accent</item>
-        <item name="com.maxmpz.audioplayer:ListHeaderButton_scene_header_drawableTint">@color/onyx_accent</item>
         <item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Onyx_NavbarSeekbar</item>
         <item name="android:colorAccent">@color/onyx_accent</item>
         <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
