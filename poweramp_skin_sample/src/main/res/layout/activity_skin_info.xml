@@ -71,30 +71,53 @@
 			tools:ignore="UsingOnClickInXml"
 			/>
 
-		<Button
-			android:onClick="startWithSampleSkin"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:padding="16dp"
-			android:text="@string/start_with_sample_skin"
-			android:textSize="16sp"
-			android:layout_marginLeft="10dp"
-			android:layout_marginRight="10dp"
-			tools:ignore="UsingOnClickInXml"
-			/>
+        <Button
+            android:onClick="startWithSilkSkin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="@string/apply_silk"
+            android:textSize="16sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            tools:ignore="UsingOnClickInXml"
+            />
 
-		<Button
-			android:onClick="startWithSampleAAASkin"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:padding="16dp"
-			android:text="@string/start_with_sample_aaa_skin"
-			android:textSize="16sp"
-			android:layout_marginLeft="10dp"
-			android:layout_marginRight="10dp"
-			tools:ignore="UsingOnClickInXml"
-			/>
+        <Button
+            android:onClick="startWithOnyxSkin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="@string/apply_onyx"
+            android:textSize="16sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            tools:ignore="UsingOnClickInXml"
+            />
 
+        <Button
+            android:onClick="startWithAuraSkin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="@string/apply_aura"
+            android:textSize="16sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            tools:ignore="UsingOnClickInXml"
+            />
+
+        <Button
+            android:onClick="startWithRiotSkin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="@string/apply_riot"
+            android:textSize="16sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            tools:ignore="UsingOnClickInXml"
+            />
 		<Button
 			android:onClick="openPowerampThemeSettings"
 			android:layout_width="match_parent"
