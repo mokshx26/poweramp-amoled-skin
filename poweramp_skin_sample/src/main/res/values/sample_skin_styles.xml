@@ -7,23 +7,23 @@
 	     Poweramp styles/attributes/values start with "com.maxmpz.audioplayer:", otherwise syntax is the standard Android xml resource syntax
 	 -->
 	<style name="SampleSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
-        <item name="android:textColorPrimary">#F1F7F5</item>
-        <item name="android:textColorSecondary">#A7BCB8</item>
-        <item name="com.maxmpz.audioplayer:colorBgPrimary">#091316</item>
-        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E6091316</item>
-        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B3091316</item>
-        <item name="com.maxmpz.audioplayer:colorBgLight">#142126</item>
-        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#20343A</item>
-        <item name="com.maxmpz.audioplayer:colorAABgColor">#091316</item>
-        <item name="com.maxmpz.audioplayer:colorShade">#88091316</item>
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#B8C0D4</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#0B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E60B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B30B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#131722</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#1D2333</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#0B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#880B0D14</item>
         <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
-        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F1F7F5</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5F7FA</item>
         <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#A8D8CE</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#D5EEE8</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F7FA</item>
         <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
         <!-- Keep library track labels readable on the dark base theme. -->
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
@@ -41,15 +41,15 @@
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt_zoomed">@style/AmyReadableTrackTitle_scene_grid_1_alt_zoomed</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header">@style/AmyReadableTrackTitle_scene_header</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1">@style/AmyReadableTrackTitle_scene_header_1</item>
-		<item name="com.maxmpz.audioplayer:corners_navbar">18dp</item>
+		<item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
 
-		<item name="com.maxmpz.audioplayer:corners_popup">16dp</item>
-		<item name="com.maxmpz.audioplayer:corners_medium">12dp</item>
-		<item name="com.maxmpz.audioplayer:corners_medium_plus">14dp</item>
-		<item name="com.maxmpz.audioplayer:corners_searchbar">18dp</item>
-		<item name="com.maxmpz.audioplayer:corners_mini">10dp</item>
-		<item name="com.maxmpz.audioplayer:corners_large">20dp</item>
-		<item name="com.maxmpz.audioplayer:corners_small">6dp</item>
+		<item name="com.maxmpz.audioplayer:corners_popup">2dp</item>
+		<item name="com.maxmpz.audioplayer:corners_medium">4dp</item>
+		<item name="com.maxmpz.audioplayer:corners_medium_plus">4dp</item>
+		<item name="com.maxmpz.audioplayer:corners_searchbar">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_mini">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_large">8dp</item>
+		<item name="com.maxmpz.audioplayer:corners_small">1dp</item>
 
 		<item name="com.maxmpz.audioplayer:corners_aa_tracks">2dp</item>
 		<item name="com.maxmpz.audioplayer:corners_aa_albums">2dp</item>
@@ -928,7 +928,21 @@
     </style>
 
     <!-- Silk: a softer, more tactile slate treatment, isolated from Riot's shared sample base. -->
-    <style name="SilkSkin" parent="SampleSkin">
+    <style name="SilkSkin" parent="SampleSkin"> 
+        <item name="android:textColorPrimary">#F1F7F5</item>
+        <item name="android:textColorSecondary">#A7BCB8</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#091316</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E6091316</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B3091316</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#142126</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#20343A</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#091316</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#88091316</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F1F7F5</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33D9F2E8</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#A8D8CE</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#D5EEE8</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33D9F2E8</item>
         <item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
         <item name="com.maxmpz.audioplayer:corners_popup">16dp</item>
         <item name="com.maxmpz.audioplayer:corners_medium">14dp</item>
