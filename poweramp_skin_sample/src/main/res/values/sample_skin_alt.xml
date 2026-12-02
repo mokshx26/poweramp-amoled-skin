@@ -39,6 +39,12 @@
         <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Proxima_TopMetaInfo</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_small">@style/AuraReadableTrackLine2_scene_small</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed">@style/AuraReadableTrackLine2_scene_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid">@style/AuraReadableTrackLine2_scene_grid</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed">@style/AuraReadableTrackLine2_scene_grid_zoomed</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header">@style/AuraReadableTrackLine2_scene_header</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1">@style/AuraReadableTrackLine2_scene_header_1</item>
         <!-- Explicit list-scene title bindings for Aura; player AA labels remain separately styled. -->
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_small">@style/AmyReadableTrackTitle_scene_small</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1">@style/AmyReadableTrackTitle_scene_1</item>
