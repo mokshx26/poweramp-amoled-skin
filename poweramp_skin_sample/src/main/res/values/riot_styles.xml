@@ -2,7 +2,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Riot: electric-blue accents, deep navy controls and a black textured canvas. -->
-    <style name="RiotSkin" parent="SampleSkin">
+    <style name="RiotSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
         <item name="android:windowBackground">@drawable/riot_background</item>
         <item name="android:textColorPrimary">#F4F8FF</item>
         <item name="android:textColorSecondary">#AAB9D8</item>
@@ -39,6 +39,9 @@
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/RiotTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/RiotTrackLine2</item>
         <item name="com.maxmpz.audioplayer:Navbar">@style/RiotNavbar</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/RiotNavbar_scene_navbar_1line_sheet</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/RiotNavbar_scene_navbar_2lines</item>
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Riot_TopListWidget</item>
     </style>
 
     <style name="RiotTrackTitle" parent="ReadableTrackTitle">
@@ -47,6 +50,17 @@
 
     <style name="RiotTrackLine2" parent="ReadableTrackLine2">
         <item name="android:textColor">#B7C8E8</item>
+    </style>
+
+    <style name="Riot_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+        <item name="com.maxmpz.audioplayer:listMilkMode">none</item>
+    </style>
+
+    <style name="RiotNavbar_scene_navbar_1line_sheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">
+        <item name="android:background">#080D58</item>
+    </style>
+    <style name="RiotNavbar_scene_navbar_2lines" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">
+        <item name="android:background">#080D58</item>
     </style>
 
     <style name="RiotNavbar" parent="com.maxmpz.audioplayer:Navbar">
