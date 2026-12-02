@@ -1713,3 +1713,7 @@ com.poweramp.v3.sampleskin:dimen/AAA_ItemTrackLine2_scene_aa_marginTop = 0x80010
 com.poweramp.v3.sampleskin:drawable/abc_seekbar_tick_mark_material = 0x8002004e
 com.poweramp.v3.sampleskin:attr/alertDialogButtonGroupStyle = 0x80090023
 com.poweramp.v3.sampleskin:style/AAA_ItemRatingBar_anim_ratingbar_pressed = 0x80070003
+com.poweramp.v3.sampleskin:style/SilkSkin = 0x80070288
+com.poweramp.v3.sampleskin:style/NoirSkin = 0x80070289
+com.poweramp.v3.sampleskin:style/ProximaSkin = 0x8007028a
+com.poweramp.v3.sampleskin:style/RiotSkin = 0x8007028b
