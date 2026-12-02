@@ -83,9 +83,9 @@
     </style>
 
     <style name="Onyx_TopMilk" parent="com.maxmpz.audioplayer:TopMilk">
-        <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.45</item>
-        <item name="com.maxmpz.audioplayer:aaBlurSaturation">0.8</item>
-        <item name="com.maxmpz.audioplayer:aaBgColor">#000000</item>
+        <item name="aaBlurIntensity">0.45</item>
+        <item name="aaBlurSaturation">0.8</item>
+        <item name="aaBgColor">#000000</item>
     </style>
     <style name="Onyx_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
         <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
