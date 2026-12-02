@@ -1,8 +1,8 @@
 <resources>
 	<string name="app_name">Amy</string>
 
-	<string name="start_with_sample_skin">Start Poweramp\nwith Sample Skin</string>
-	<string name="start_with_sample_aaa_skin">Start Poweramp\nwith Sample Skin Alternative Layout</string>
+	<string name="start_with_sample_skin">Apply Silk</string>
+	<string name="start_with_sample_aaa_skin">Apply Onyx</string>
 
 	<string name="installation_ok">Successfully installed</string>
 
@@ -125,4 +125,8 @@
     <string name="skin_proxima_lists">Blurred library background</string>
     <string name="skin_riot">Riot</string>
     <string name="skin_riot_description">Electric-blue accents, deep navy pill controls and a dark textured player.</string>
+    <string name="apply_silk">Apply Silk</string>
+    <string name="apply_onyx">Apply Onyx</string>
+    <string name="apply_aura">Apply Aura</string>
+    <string name="apply_riot">Apply Riot</string>
 </resources>
