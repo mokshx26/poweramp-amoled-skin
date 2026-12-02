@@ -28,19 +28,6 @@
         <!-- Keep library track labels readable on the dark base theme. -->
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed">@style/SilkTrackTitle_scene_zoomed</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_zoomed">@style/SilkTrackTitle_scene_grid_zoomed</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1">@style/SilkTrackTitle_scene_header_1</item>
-<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed">@style/SilkTrackLine2_scene_zoomed</item>
-<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed">@style/SilkTrackLine2_scene_grid_zoomed</item>
-<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1">@style/SilkTrackLine2_scene_header_1</item>
-<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Silk_ItemTrackLine2_scene_aa</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_1">@style/AmyReadableTrackTitle_scene_1</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed">@style/AmyReadableTrackTitle_scene_zoomed</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid">@style/AmyReadableTrackTitle_scene_grid</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt">@style/AmyReadableTrackTitle_scene_grid_1_alt</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_zoomed">@style/AmyReadableTrackTitle_scene_grid_1_zoomed</item>
-<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header">@style/AmyReadableTrackTitle_scene_header</item>
 <item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
 
 		<item name="com.maxmpz.audioplayer:corners_popup">2dp</item>
@@ -189,8 +176,6 @@
 		<item name="com.maxmpz.audioplayer:TopSearchPanel">@style/TopSearchPanel</item>
 		<item name="com.maxmpz.audioplayer:TopSearchCloseButton">@style/TopSearchCloseButton</item>
 <!-- NOTE: we override this for OpenSansFont/UnbuntuFont as well -->
-<item name="com.maxmpz.audioplayer:ItemTrackLine2_Text">@style/ItemTrackLine2_Text</item>
-
 		<!-- Add style to manipilate AA image scale while playing and paused -->
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/ItemTrackAAImage_scene_aa</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa_playing">@style/ItemTrackAAImage_scene_aa_playing</item>
@@ -221,10 +206,7 @@
 		<item name="com.maxmpz.audioplayer:reduceBottomInset">0dp</item>
 	</style>
 
-	<style name="ItemTrackTitle_Text" parent="com.maxmpz.audioplayer:ItemTrackTitle_Text">
-		<item name="com.maxmpz.audioplayer:textSizeMultiplierPref">@+id/titleLine2FontSize</item>
-	</style>
-<style name="ReadableTrackTitle" parent="com.maxmpz.audioplayer:ItemTrackTitle">
+	<style name="ReadableTrackTitle" parent="com.maxmpz.audioplayer:ItemTrackTitle">
 		<item name="android:textColor">#F5F7FA</item>
 		<item name="android:visibility">visible</item>
 	</style>
@@ -240,23 +222,6 @@
 	<style name="TopSearchCloseButton" parent="com.maxmpz.audioplayer:TopSearchCloseButton">
 		<!-- Make gravity relative to edit text now as we have scalable container height now -->
 		<item name="com.maxmpz.audioplayer:layout_gravityTarget">@com.maxmpz.audioplayer:id/search_edit</item>
-	</style>
-
-	<style name="TopListSearchEditText" parent="com.maxmpz.audioplayer:TopListSearchEditText">
-		<!-- The seekbar preference key we want to use here.
-		     The preference key containing float size _multiplier_.
-		     The multipler is applied to android:textSize set for given textview or other view with the text.
-
-		     Resulting text size in pixels will be:
-		       android:textSize in dp * textSizePref preference float value
-		       or
-		       android:textSize in sp * user system text size preference * textSizePref preference float value.
-
-		     Different text or view styles may have different textSizePref values. We use multiplier here instead of the fixed font size value
-		     to allow all the default text sizes (defined by default theme/styles) to be valid without extra configuration.
-		 -->
-		<item name="com.maxmpz.audioplayer:textSizeMultiplierPref">@+id/searchEditFontSize</item>
-		<item name="android:layout_marginRight">24dp</item><!-- Give some space to the close button -->
 	</style>
 
 	<!-- We need to change layout in all "scenes" for the target view, in this case, Navbar -->
@@ -867,30 +832,6 @@
 
 
     <!-- Explicit scene-level title styles: Poweramp list scenes do not always inherit ItemTrackTitle. -->
-<style name="AmyReadableTrackTitle_scene_1" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_1">
-        <item name="android:textColor">#F5F7FA</item>
-        <item name="android:visibility">visible</item>
-    </style>
-<style name="AmyReadableTrackTitle_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed">
-        <item name="android:textColor">#F5F7FA</item>
-        <item name="android:visibility">visible</item>
-    </style>
-<style name="AmyReadableTrackTitle_scene_grid" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid">
-        <item name="android:textColor">#F5F7FA</item>
-        <item name="android:visibility">visible</item>
-    </style>
-<style name="AmyReadableTrackTitle_scene_grid_1_alt" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_alt">
-        <item name="android:textColor">#F5F7FA</item>
-        <item name="android:visibility">visible</item>
-    </style>
-<style name="AmyReadableTrackTitle_scene_grid_1_zoomed" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_1_zoomed">
-        <item name="android:textColor">#F5F7FA</item>
-        <item name="android:visibility">visible</item>
-    </style>
-<style name="AmyReadableTrackTitle_scene_header" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_header">
-        <item name="android:textColor">#F5F7FA</item>
-        <item name="android:visibility">visible</item>
-    </style>
 <!-- Silk: a softer, more tactile slate treatment, isolated from Riot's shared sample base. -->
     <style name="SilkSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black"> 
         <item name="android:textColorPrimary">#F1F7F5</item>
@@ -936,23 +877,6 @@
 
 
     <!-- Silk: explicit readable labels for the circular player artwork scene. -->
-<style name="Silk_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
-        <item name="android:textColor">#A7BCB8</item>
-        <item name="android:visibility">visible</item>
-        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
-    </style>
-    <!-- Silk list scene labels retain SDK geometry while forcing the intended readable colors. -->
-<style name="SilkTrackTitle_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_zoomed"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
-<style name="SilkTrackTitle_scene_grid_zoomed" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_grid_zoomed"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
-<style name="SilkTrackTitle_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_1"><item name="android:textColor">#F1F7F5</item><item name="android:visibility">visible</item></style>
-<style name="SilkTrackLine2_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
-<style name="SilkTrackLine2_scene_grid_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
-<style name="SilkTrackLine2_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
-
-
-    <!-- Aura: keep artist/album labels readable in multi-line library scenes. -->
-<style name="AuraReadableTrackLine2_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
-<style name="AuraReadableTrackLine2_scene_grid_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
-<style name="AuraReadableTrackLine2_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
-
+<!-- Silk list scene labels retain SDK geometry while forcing the intended readable colors. -->
+<!-- Aura: keep artist/album labels readable in multi-line library scenes. -->
 </resources>
