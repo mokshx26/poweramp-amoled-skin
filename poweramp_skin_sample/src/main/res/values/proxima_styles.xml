@@ -145,4 +145,42 @@
         <item name="com.maxmpz.audioplayer:aaBlurPinLight">0.35</item>
         <item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
     </style>
+
+    <!-- Aura base theme: skins.xml references this style directly. -->
+    <style name="ProximaSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#B8C0D4</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#0B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F20B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#E60B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#151A25</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#20283A</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#0B0D14</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#99070A10</item>
+        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#44FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#D8E2FF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
+        <!-- Activate Aura's main library art and blur effect. -->
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_MainListWidget</item>
+        <item name="com.maxmpz.audioplayer:aaEffectList">@style/Proxima_ListMilkEffect</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:corners_navbar">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_popup">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium_plus">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_searchbar">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_mini">8dp</item>
+        <item name="com.maxmpz.audioplayer:corners_large">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_small">6dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">12dp</item>
+    </style>
+
 </resources>
