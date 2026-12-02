@@ -943,6 +943,9 @@
         <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#A8D8CE</item>
         <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#D5EEE8</item>
         <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33D9F2E8</item>
+        <!-- Explicitly bind library track labels in Silk instead of relying on inherited base-theme mappings. -->
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
         <item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
         <item name="com.maxmpz.audioplayer:corners_popup">16dp</item>
         <item name="com.maxmpz.audioplayer:corners_medium">14dp</item>
