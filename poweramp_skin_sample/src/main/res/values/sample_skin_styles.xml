@@ -926,4 +926,31 @@
         <item name="android:textColor">#F5F7FA</item>
         <item name="android:visibility">visible</item>
     </style>
+
+    <!-- Silk: a softer, more tactile slate treatment, isolated from Riot's shared sample base. -->
+    <style name="SilkSkin" parent="SampleSkin">
+        <item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
+        <item name="com.maxmpz.audioplayer:corners_popup">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium_plus">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_searchbar">20dp</item>
+        <item name="com.maxmpz.audioplayer:corners_mini">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_large">24dp</item>
+        <item name="com.maxmpz.audioplayer:corners_small">8dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">14dp</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Silk_TopMetaInfo</item>
+    </style>
+
+    <style name="Silk_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+    </style>
+
 </resources>
