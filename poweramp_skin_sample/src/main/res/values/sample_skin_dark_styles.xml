@@ -12,8 +12,11 @@
         <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
         <item name="com.maxmpz.audioplayer:colorShade">#C4000000</item>
         <item name="com.maxmpz.audioplayer:colorBgNavbar">#141414</item>
-        <item name="com.maxmpz.audioplayer:colorNavbarIcons">#787878</item>
-        <item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">@color/onyx_accent</item>
+        <item name="com.maxmpz.audioplayer:colorNavbarIcons">@color/onyx_navbar_icons</item>
+        <item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">#787878</item>
+        <item name="com.maxmpz.audioplayer:colorPrimary">@color/onyx_accent</item>
+        <item name="com.maxmpz.audioplayer:ListHeaderButton_scene_header_drawableTint">@color/onyx_accent</item>
+        <item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Onyx_NavbarSeekbar</item>
         <item name="android:colorAccent">@color/onyx_accent</item>
         <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
@@ -81,6 +84,11 @@
         <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/Onyx_Navbar_scene_navbar_2lines</item>
         <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark">@style/Onyx_ItemTrackPlayingMark</item>
         <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark_scenes_hidden">@style/ItemTrackPlayingMark_scenes_hidden</item>
+    </style>
+
+    <style name="Onyx_NavbarSeekbar" parent="com.maxmpz.audioplayer:NavbarSeekbar">
+        <item name="android:progressDrawable">@drawable/onyx_seekbar_progress</item>
+        <item name="android:thumb">@android:color/transparent</item>
     </style>
 
     <style name="Onyx_TopMilk" parent="com.maxmpz.audioplayer:TopMilk">
@@ -158,6 +166,11 @@
         <item name="android:paddingBottom">0dp</item>
         <item name="com.maxmpz.audioplayer:labelBackground">@null</item>
         <item name="android:textColor">#00000000</item>
+        <item name="com.maxmpz.audioplayer:thumb">@drawable/onyx_vol_thumb_tiny</item>
+        <item name="com.maxmpz.audioplayer:thumbWidth">8dp</item>
+        <item name="com.maxmpz.audioplayer:thumbHeight">8dp</item>
+        <item name="com.maxmpz.audioplayer:colorKnob">#E91E63</item>
+        <item name="com.maxmpz.audioplayer:colorKnobIndicator">#E91E63</item>
     </style>
 
     <style name="Onyx_TopPrevCat" parent="AAA_TopPrevCat">
