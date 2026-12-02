@@ -65,29 +65,20 @@ class SkinInfoActivity : Activity() {
         startActivity(intent)
     }
 
-    fun startWithSampleSkin(view: View?) {
+    private fun startWithSkin(themeId: Int) {
         val pak = getPaPak() ?: return
-
         val intent = Intent(Intent.ACTION_MAIN)
             .setClassName(pak, "com.maxmpz.audioplayer.StartupActivity")
             .putExtra("theme_pak", packageName)
-            .putExtra("theme_id", R.style.SampleSkin)
+            .putExtra("theme_id", themeId)
         startActivity(intent)
-        //Toast.makeText(this, R.string.skin_applied_msg, Toast.LENGTH_LONG).show(); // Enable toast if needed
         finish()
     }
 
-    fun startWithSampleAAASkin(view: View?) {
-        val pak = getPaPak() ?: return
-
-        val intent = Intent(Intent.ACTION_MAIN)
-            .setClassName(pak, "com.maxmpz.audioplayer.StartupActivity")
-            .putExtra("theme_pak", packageName)
-            .putExtra("theme_id", R.style.SampleSkinAAA)
-        startActivity(intent)
-        //Toast.makeText(this, R.string.skin_applied_msg, Toast.LENGTH_LONG).show(); // Enable toast if needed
-        finish()
-    }
+    fun startWithSilkSkin(view: View?) = startWithSkin(R.style.SilkSkin)
+    fun startWithOnyxSkin(view: View?) = startWithSkin(R.style.NoirSkin)
+    fun startWithAuraSkin(view: View?) = startWithSkin(R.style.ProximaSkin)
+    fun startWithRiotSkin(view: View?) = startWithSkin(R.style.RiotSkin)
 
     fun openPowerampThemeSettings(view: View?) {
         val pak = getPaPak() ?: return
@@ -97,7 +88,7 @@ class SkinInfoActivity : Activity() {
             // If theme_pak/theme_id specified for open/theme, will scroll to/opens this skins settings
             .putExtra("open", "theme")
             .putExtra("theme_pak", packageName)
-            .putExtra("theme_id", R.style.SampleSkin)
+            .putExtra("theme_id", R.style.SilkSkin)
         startActivityForResult(intent, 1) // startActivityForResult is required for open=theme
         finish()
     }
