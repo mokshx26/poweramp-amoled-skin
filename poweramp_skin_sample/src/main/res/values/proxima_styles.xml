@@ -47,6 +47,13 @@
 		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F7FA</item>
 		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F7FA</item>
 		<item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
+        <!-- Blended labels and action controls must float directly over the artwork. -->
+        <item name="com.maxmpz.audioplayer:alt_title_bg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:alt_ratingbar_bg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:alt_menu_bg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorAltTitle">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorAltMenu">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:colorRating">#F5F7FA</item>
 
 		<item name="com.maxmpz.audioplayer:TopListWidget">@style/Proxima_Blended_TopListWidget</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Proxima_Blended_ItemTrackAAImage_scene_aa</item>
@@ -81,13 +88,7 @@
         <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
 		<!-- Where the fade starts, of the cover height. The fade ends at the cover bottom -->
 		<item name="com.maxmpz.audioplayer:aaBlendedFadeStart">70%</item>
-        <item name="com.maxmpz.audioplayer:aaMaxXRotation">3.0</item>
-        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-8.0</item>
-        <item name="com.maxmpz.audioplayer:aaMaxZRotation">3.0</item>
-        <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
-        <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
-        <item name="com.maxmpz.audioplayer:aaMaxScale">0.82</item>
-        <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
+        <!-- Blended artwork is a full-bleed canvas: keep the SDK's zero-tilt, full-scale defaults. -->
 	</style>
 
 	<!-- The cover -->
@@ -96,9 +97,13 @@
 
 	<!-- The labels and buttons over the cover -->
 	<style name="Proxima_Blended_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:Blended_ItemTrackTitle_scene_aa">
-	</style>
-	<style name="Proxima_Blended_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:Blended_ItemTrackLine2_scene_aa">
-	</style>
+        <item name="android:textColor">#F5F7FA</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+    </style>
+    <style name="Proxima_Blended_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:Blended_ItemTrackLine2_scene_aa">
+        <item name="android:textColor">#B8C0D4</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+    </style>
 	<style name="Proxima_Blended_ItemRatingBar_scene_aa" parent="com.maxmpz.audioplayer:Blended_ItemRatingBar_scene_aa">
 	</style>
 	<style name="Proxima_Blended_ItemLike_scene_aa" parent="com.maxmpz.audioplayer:Blended_ItemLike_scene_aa">
