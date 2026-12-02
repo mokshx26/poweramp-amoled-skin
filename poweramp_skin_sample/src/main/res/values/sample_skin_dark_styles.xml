@@ -1,57 +1,93 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
-    <!-- NOIR AMOLED uses the stable Poweramp black base theme. -->
+    <!-- Onyx: clean AMOLED player with a restrained magenta accent. -->
     <style name="NoirSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
         <item name="android:textColorPrimary">#F5F5F5</item>
-        <item name="android:textColorSecondary">#A8A8A8</item>
-        <item name="android:colorAccent">#F5F5F5</item>
-        <item name="com.maxmpz.audioplayer:colorBgNavbar">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
-        <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F5F5F5</item>
-        <item name="com.maxmpz.audioplayer:colorIconLessContrast">#A0A0A0</item>
-        <item name="com.maxmpz.audioplayer:colorIconDisabled">#666666</item>
-        <item name="com.maxmpz.audioplayer:colorStroke">#26FFFFFF</item>
+        <item name="android:textColorSecondary">#9E9E9E</item>
+        <item name="android:colorAccent">@color/onyx_accent</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#FF000000</item>
         <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#FF000000</item>
         <item name="com.maxmpz.audioplayer:colorBgLight">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">#000000</item>
         <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
-        <item name="com.maxmpz.audioplayer:colorShade">#99000000</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#C4000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgNavbar">#141414</item>
+        <item name="com.maxmpz.audioplayer:colorNavbarIcons">#787878</item>
+        <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorIconLessContrast">#9E9E9E</item>
+        <item name="com.maxmpz.audioplayer:colorIconDisabled">#555555</item>
+        <item name="com.maxmpz.audioplayer:colorStroke">#1EFFFFFF</item>
         <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
-        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5F5F5</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#F5F5F5</item>
-        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5F5F5</item>
-        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#33FFFFFF</item>
-        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">12dp</item>
-        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">8dp</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#2EFFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">@color/onyx_accent</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#2A2A2A</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_marginLR">30dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_marginB">10dp</item>
         <item name="com.maxmpz.audioplayer:TopListWidget">@style/Onyx_TopListWidget</item>
         <item name="com.maxmpz.audioplayer:TopAABounds">@style/Onyx_TopAABounds</item>
         <item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Onyx_ItemTrackAAImage_scene_aa</item>
         <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
         <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Onyx_ItemTrackTitle_scene_aa</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Onyx_ItemTrackLine2_scene_aa</item>
+        <item name="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">@style/Onyx_HideArtworkControl</item>
+        <item name="com.maxmpz.audioplayer:ItemLikeUnlikeLayout_scene_aa">@style/Onyx_HideArtworkControl</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">@style/Onyx_HideArtworkControl</item>
+        <item name="com.maxmpz.audioplayer:TopWaveseek">@style/Onyx_TopWaveseek</item>
+        <item name="com.maxmpz.audioplayer:TopWaveseekLayout">@style/Onyx_TopWaveseekLayout</item>
+        <item name="com.maxmpz.audioplayer:TopWaveseekLayout_extraLayout">@layout/merge_onyx_seekbar</item>
+        <item name="com.maxmpz.audioplayer:TopTrackElapsed">@style/AAA_TopTrackElapsed</item>
+        <item name="com.maxmpz.audioplayer:TopTrackElapsed_scene_playing">@style/AAA_TopTrackElapsed_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopTrackDuration">@style/AAA_TopTrackDuration</item>
+        <item name="com.maxmpz.audioplayer:TopTrackDuration_scene_playing">@style/AAA_TopTrackDuration_scene_playing</item>
         <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Onyx_TopMetaInfo</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Onyx_TopMetaInfoLayout</item>
+        <item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Onyx_TopSubAAButtons</item>
+        <item name="com.maxmpz.audioplayer:TopPlay">@style/AAA_TopPlay</item>
+        <item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/AAA_TopPlay_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopPause">@style/AAA_TopPause</item>
+        <item name="com.maxmpz.audioplayer:TopPause_scene_playing">@style/AAA_TopPause_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopRw">@style/AAA_TopRw</item>
+        <item name="com.maxmpz.audioplayer:TopRw_scene_playing">@style/AAA_TopRw_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopFf">@style/AAA_TopFf</item>
+        <item name="com.maxmpz.audioplayer:TopFf_scene_playing">@style/AAA_TopFf_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopPrevCat">@style/AAA_TopPrevCat</item>
+        <item name="com.maxmpz.audioplayer:TopNextCat">@style/AAA_TopNextCat</item>
+        <item name="com.maxmpz.audioplayer:Navbar">@style/Onyx_Navbar</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/Onyx_Navbar_scene_navbar_1line_sheet</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/Onyx_Navbar_scene_navbar_2lines</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark">@style/Onyx_ItemTrackPlayingMark</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark_scenes_hidden">@style/ItemTrackPlayingMark_scenes_hidden</item>
     </style>
 
-    <!-- Lower and cap the player artwork size while preserving the square AA ratio. -->
     <style name="Onyx_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
         <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
-        <item name="com.maxmpz.audioplayer:aaMaxSize">320dp</item>
-        <item name="com.maxmpz.audioplayer:aaMarginTop">52dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingTop">12dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
+        <item name="android:layout_marginBottom">130dp</item>
     </style>
 
-    <!-- A restrained translucent glass rim around the square artwork. -->
-    <style name="Onyx_ItemTrackAAImage_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">
-        <item name="android:background">@drawable/onyx_art_glass_frame</item>
-        <item name="android:padding">10dp</item>
-    </style>
-
+    <style name="Onyx_ItemTrackAAImage_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa"/>
     <style name="Onyx_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
         <item name="com.maxmpz.audioplayer:listMilkMode">none</item>
         <item name="com.maxmpz.audioplayer:listSubstyle">@style/Onyx_ListSubstyle</item>
@@ -59,23 +95,108 @@
         <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
     </style>
     <style name="Onyx_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle2">
-        <!-- Build 1035 reads the main artwork geometry from the TopListWidget's ListSubstyle2.
-             Keeping these values here (rather than only on TopAABounds) makes the bounds
-             and the actual artwork layout use the same dimensions. -->
         <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
-        <item name="com.maxmpz.audioplayer:aaMaxSize">320dp</item>
-        <item name="com.maxmpz.audioplayer:aaMarginTop">52dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingTop">12dp</item>
-        <item name="com.maxmpz.audioplayer:aaMaxXRotation">3.0</item>
-        <item name="com.maxmpz.audioplayer:aaMaxYRotation">-8.0</item>
-        <item name="com.maxmpz.audioplayer:aaMaxZRotation">3.0</item>
-        <item name="com.maxmpz.audioplayer:absForYRotation">true</item>
-        <item name="com.maxmpz.audioplayer:absForZRotation">true</item>
-        <item name="com.maxmpz.audioplayer:aaMaxScale">0.82</item>
-        <item name="com.maxmpz.audioplayer:aaDenseFactor">1.08</item>
+        <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">1</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">1</item>
+    </style>
+
+    <style name="Onyx_HideArtworkControl">
+        <item name="android:visibility">gone</item>
+    </style>
+    <style name="Onyx_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+        <item name="android:textColor">#F5F5F5</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Onyx_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+        <item name="android:textColor">#9E9E9E</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="Onyx_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
+        <item name="android:enabled">false</item>
+        <item name="android:visibility">gone</item>
+        <item name="com.maxmpz.audioplayer:applyScene">false</item>
+    </style>
+    <style name="Onyx_TopWaveseekLayout" parent="com.maxmpz.audioplayer:TopWaveseekLayout">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:layout_marginTop">25dp</item>
+        <item name="android:layout_marginLeft">20dp</item>
+        <item name="android:layout_marginRight">20dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+    </style>
+    <style name="Onyx_Seek" parent="@android:style/Widget.Material.SeekBar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:progressDrawable">@drawable/onyx_seekbar_progress</item>
+        <item name="android:thumb">@android:color/transparent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
     </style>
 
     <style name="Onyx_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
-        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">@drawable/onyx_meta_pill</item>
+        <item name="android:textColor">#9E9E9E</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+    <style name="Onyx_TopMetaInfoLayout" parent="com.maxmpz.audioplayer:TopMetaInfoLayout">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/line2</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+    </style>
+    <style name="Onyx_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/meta_info_layout</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+    </style>
+
+    <style name="Onyx_Navbar" parent="com.maxmpz.audioplayer:Navbar">
+        <item name="android:background">@drawable/onyx_floating_navbar_bg</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+    <style name="Onyx_Navbar_scene_navbar_1line_sheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">
+        <item name="android:background">@drawable/onyx_floating_navbar_bg</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+    <style name="Onyx_Navbar_scene_navbar_2lines" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">
+        <item name="android:background">@drawable/onyx_floating_navbar_bg</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+    <style name="Onyx_ItemTrackPlayingMark" parent="ItemTrackPlayingMark">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/onyx_playing_row_card</item>
+        <item name="android:layout_marginLeft">4dp</item>
+        <item name="android:layout_marginRight">4dp</item>
     </style>
 </resources>
