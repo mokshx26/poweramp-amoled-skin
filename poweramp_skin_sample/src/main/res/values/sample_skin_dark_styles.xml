@@ -2,6 +2,16 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="ResourceCycle, NewApi">
     <!-- NOIR AMOLED uses the stable Poweramp black base theme. -->
     <style name="NoirSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+        <item name="android:textColorPrimary">#F5F5F5</item>
+        <item name="android:textColorSecondary">#A8A8A8</item>
+        <item name="android:colorAccent">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorBgNavbar">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorIconLessContrast">#A0A0A0</item>
+        <item name="com.maxmpz.audioplayer:colorIconDisabled">#666666</item>
+        <item name="com.maxmpz.audioplayer:colorStroke">#26FFFFFF</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
         <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#FF000000</item>
         <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#FF000000</item>
