@@ -868,6 +868,8 @@
         <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">10dp</item>
         <item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">10dp</item>
         <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">14dp</item>
+        <!-- Keep the main player artwork circular; list artwork keeps its softer 10dp corners. -->
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">matchHeight</item>
         <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Silk_TopMetaInfo</item>
     </style>
 
