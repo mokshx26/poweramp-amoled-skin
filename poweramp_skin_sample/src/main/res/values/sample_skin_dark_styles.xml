@@ -68,14 +68,14 @@
         <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Onyx_TopMetaInfo</item>
         <item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Onyx_TopMetaInfoLayout</item>
         <item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Onyx_TopSubAAButtons</item>
-        <item name="com.maxmpz.audioplayer:TopPlay">@style/AAA_TopPlay</item>
-        <item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/AAA_TopPlay_scene_playing</item>
-        <item name="com.maxmpz.audioplayer:TopPause">@style/AAA_TopPause</item>
-        <item name="com.maxmpz.audioplayer:TopPause_scene_playing">@style/AAA_TopPause_scene_playing</item>
-        <item name="com.maxmpz.audioplayer:TopRw">@style/AAA_TopRw</item>
-        <item name="com.maxmpz.audioplayer:TopRw_scene_playing">@style/AAA_TopRw_scene_playing</item>
-        <item name="com.maxmpz.audioplayer:TopFf">@style/AAA_TopFf</item>
-        <item name="com.maxmpz.audioplayer:TopFf_scene_playing">@style/AAA_TopFf_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopPlay">@style/Onyx_TopPlay</item>
+        <item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Onyx_TopPlay_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopPause">@style/Onyx_TopPause</item>
+        <item name="com.maxmpz.audioplayer:TopPause_scene_playing">@style/Onyx_TopPause_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopRw">@style/Onyx_TopRw</item>
+        <item name="com.maxmpz.audioplayer:TopRw_scene_playing">@style/Onyx_TopRw_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopFf">@style/Onyx_TopFf</item>
+        <item name="com.maxmpz.audioplayer:TopFf_scene_playing">@style/Onyx_TopFf_scene_playing</item>
         <item name="com.maxmpz.audioplayer:TopPrevCat">@style/Onyx_TopPrevCat</item>
         <item name="com.maxmpz.audioplayer:TopNextCat">@style/Onyx_TopNextCat</item>
         
@@ -173,13 +173,52 @@
         <item name="com.maxmpz.audioplayer:colorKnobIndicator">#E91E63</item>
     </style>
 
+    <!-- Keep all five transport positions inside the restored full-height seek/transport area. -->
+    <style name="Onyx_TopPlay" parent="AAA_TopPlay">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopPlay_scene_playing" parent="AAA_TopPlay_scene_playing">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopPause" parent="AAA_TopPause">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopPause_scene_playing" parent="AAA_TopPause_scene_playing">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopRw" parent="AAA_TopRw">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopRw_scene_playing" parent="AAA_TopRw_scene_playing">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopFf" parent="AAA_TopFf">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+    <style name="Onyx_TopFf_scene_playing" parent="AAA_TopFf_scene_playing">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+    </style>
+
     <style name="Onyx_TopPrevCat" parent="AAA_TopPrevCat">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
         <item name="android:background">@android:color/transparent</item>
         <item name="android:drawable">@drawable/onyx_cat_dot</item>
         <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
         <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
     </style>
     <style name="Onyx_TopNextCat" parent="AAA_TopNextCat">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">40dp</item>
+        <item name="android:background">@android:color/transparent</item>
         <item name="android:drawable">@drawable/onyx_cat_dot</item>
         <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
         <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
