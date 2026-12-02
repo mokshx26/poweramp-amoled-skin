@@ -58,7 +58,14 @@
         <item name="com.maxmpz.audioplayer:aaPosAnimTime">420</item>
         <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
     </style>
-    <style name="Onyx_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle">
+    <style name="Onyx_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle2">
+        <!-- Build 1035 reads the main artwork geometry from the TopListWidget's ListSubstyle2.
+             Keeping these values here (rather than only on TopAABounds) makes the bounds
+             and the actual artwork layout use the same dimensions. -->
+        <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
+        <item name="com.maxmpz.audioplayer:aaMaxSize">320dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginTop">52dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingTop">12dp</item>
         <item name="com.maxmpz.audioplayer:aaMaxXRotation">3.0</item>
         <item name="com.maxmpz.audioplayer:aaMaxYRotation">-8.0</item>
         <item name="com.maxmpz.audioplayer:aaMaxZRotation">3.0</item>
