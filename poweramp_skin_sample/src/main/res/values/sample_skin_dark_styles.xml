@@ -14,6 +14,7 @@
         <item name="com.maxmpz.audioplayer:colorBgNavbar">#141414</item>
         <item name="com.maxmpz.audioplayer:colorNavbarIcons">#787878</item>
         <item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">@color/onyx_accent</item>
+        <item name="android:colorAccent">@color/onyx_accent</item>
         <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
         <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F5F5F5</item>
@@ -53,7 +54,7 @@
         <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Onyx_ItemTrackLine2_scene_aa</item>
         <item name="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">@style/Onyx_HideArtworkControl</item>
         <item name="com.maxmpz.audioplayer:ItemLikeUnlikeLayout_scene_aa">@style/Onyx_HideArtworkControl</item>
-        <item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">@style/Onyx_HideArtworkControl</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">@style/Onyx_HideArtworkMenu</item>
         <item name="com.maxmpz.audioplayer:TopWaveseek">@style/Onyx_TopWaveseek</item>
         <item name="com.maxmpz.audioplayer:TopWaveseekLayout">@style/Onyx_TopWaveseekLayout</item>
         <item name="com.maxmpz.audioplayer:TopWaveseekLayout_extraLayout">@layout/merge_onyx_seekbar</item>
@@ -92,6 +93,8 @@
         <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
         <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
         <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
+        <item name="android:layout_marginLeft">20dp</item>
+        <item name="android:layout_marginRight">20dp</item>
         <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
         <item name="android:layout_marginBottom">130dp</item>
     </style>
@@ -119,10 +122,14 @@
     <style name="Onyx_HideArtworkControl">
         <item name="android:visibility">gone</item>
     </style>
+    <style name="Onyx_HideArtworkMenu" parent="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">
+        <item name="android:visibility">gone</item>
+    </style>
     <style name="Onyx_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackTitle_scene_aa">
         <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
         <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
         <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:gravity">center_horizontal</item>
         <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
         <item name="android:textColor">#F5F5F5</item>
         <item name="android:textStyle">bold</item>
@@ -152,6 +159,7 @@
     </style>
 
     <style name="Onyx_TopPrevCat" parent="AAA_TopPrevCat">
+        <item name="android:background">@android:color/transparent</item>
         <item name="android:drawable">@drawable/onyx_cat_dot</item>
         <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
         <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
@@ -169,6 +177,7 @@
     </style>
     <style name="Onyx_TopWaveseekLayout" parent="com.maxmpz.audioplayer:TopWaveseekLayout">
         <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
         <item name="android:layout_height">42dp</item>
         <item name="android:layout_marginTop">25dp</item>
         <item name="android:layout_marginLeft">20dp</item>
@@ -182,7 +191,7 @@
         <item name="android:paddingBottom">6dp</item>
         <item name="android:progressDrawable">@drawable/onyx_seekbar_progress</item>
         <item name="android:thumb">@android:color/transparent</item>
-        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
     </style>
 
     <style name="Onyx_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
@@ -194,7 +203,7 @@
         <item name="android:paddingBottom">4dp</item>
     </style>
     <style name="Onyx_TopMetaInfoLayout" parent="com.maxmpz.audioplayer:TopMetaInfoLayout">
-        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/line2</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
         <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
         <item name="android:layout_marginTop">12dp</item>
         <item name="android:layout_marginBottom">0dp</item>
@@ -202,6 +211,7 @@
     </style>
     <style name="Onyx_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
         <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/meta_info_layout</item>
+        <item name="android:background">@android:color/transparent</item>
         <item name="android:layout_marginTop">12dp</item>
         <item name="android:layout_marginBottom">0dp</item>
         <item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
@@ -227,10 +237,12 @@
         <item name="android:layout_marginBottom">10dp</item>
     </style>
 
-    <style name="Onyx_ItemTrackPlayingMark" parent="ItemTrackPlayingMark">
+    <style name="Onyx_ItemTrackPlayingMark" parent="com.maxmpz.audioplayer:ItemTrackPlayingMark">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">match_parent</item>
         <item name="android:background">@drawable/onyx_playing_row_card</item>
+        <item name="android:translationZ">0dp</item>
+        <item name="android:elevation">0dp</item>
         <item name="android:layout_marginLeft">4dp</item>
         <item name="android:layout_marginRight">4dp</item>
     </style>
