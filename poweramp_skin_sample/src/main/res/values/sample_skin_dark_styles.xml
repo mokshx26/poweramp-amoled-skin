@@ -13,6 +13,7 @@
         <item name="com.maxmpz.audioplayer:colorShade">#C4000000</item>
         <item name="com.maxmpz.audioplayer:colorBgNavbar">#141414</item>
         <item name="com.maxmpz.audioplayer:colorNavbarIcons">#787878</item>
+        <item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">@color/onyx_accent</item>
         <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
         <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
         <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F5F5F5</item>
@@ -42,6 +43,7 @@
         <item name="com.maxmpz.audioplayer:navbar_marginLR">30dp</item>
         <item name="com.maxmpz.audioplayer:navbar_marginB">10dp</item>
         <item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/merge_onyx_volume</item>
+        <item name="com.maxmpz.audioplayer:TopMilk">@style/Onyx_TopMilk</item>
         <item name="com.maxmpz.audioplayer:TopListWidget">@style/Onyx_TopListWidget</item>
         <item name="com.maxmpz.audioplayer:TopAABounds">@style/Onyx_TopAABounds</item>
         <item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Onyx_ItemTrackAAImage_scene_aa</item>
@@ -70,8 +72,9 @@
         <item name="com.maxmpz.audioplayer:TopRw_scene_playing">@style/AAA_TopRw_scene_playing</item>
         <item name="com.maxmpz.audioplayer:TopFf">@style/AAA_TopFf</item>
         <item name="com.maxmpz.audioplayer:TopFf_scene_playing">@style/AAA_TopFf_scene_playing</item>
-        <item name="com.maxmpz.audioplayer:TopPrevCat">@style/AAA_TopPrevCat</item>
-        <item name="com.maxmpz.audioplayer:TopNextCat">@style/AAA_TopNextCat</item>
+        <item name="com.maxmpz.audioplayer:TopPrevCat">@style/Onyx_TopPrevCat</item>
+        <item name="com.maxmpz.audioplayer:TopNextCat">@style/Onyx_TopNextCat</item>
+        
         <item name="com.maxmpz.audioplayer:Navbar">@style/Onyx_Navbar</item>
         <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/Onyx_Navbar_scene_navbar_1line_sheet</item>
         <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/Onyx_Navbar_scene_navbar_2lines</item>
@@ -79,6 +82,11 @@
         <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark_scenes_hidden">@style/ItemTrackPlayingMark_scenes_hidden</item>
     </style>
 
+    <style name="Onyx_TopMilk" parent="com.maxmpz.audioplayer:TopMilk">
+        <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.45</item>
+        <item name="com.maxmpz.audioplayer:aaBlurSaturation">0.8</item>
+        <item name="com.maxmpz.audioplayer:aaBgColor">#000000</item>
+    </style>
     <style name="Onyx_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
         <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
         <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
@@ -141,6 +149,17 @@
         <item name="android:paddingBottom">0dp</item>
         <item name="com.maxmpz.audioplayer:labelBackground">@null</item>
         <item name="android:textColor">#00000000</item>
+    </style>
+
+    <style name="Onyx_TopPrevCat" parent="AAA_TopPrevCat">
+        <item name="android:drawable">@drawable/onyx_cat_dot</item>
+        <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
+        <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
+    </style>
+    <style name="Onyx_TopNextCat" parent="AAA_TopNextCat">
+        <item name="android:drawable">@drawable/onyx_cat_dot</item>
+        <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
+        <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
     </style>
 
     <style name="Onyx_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
