@@ -30,7 +30,17 @@
 
 	     NOTE: keep TopListWidget pointing to a listSubstyle derived from Blended_ListSubstyle as the final value. If an option
 	     applied later or a globalOptions mapping replaces it, the Blended cover gets zero height -->
-	<style name="Proxima_Blended_Base" parent="com.maxmpz.audioplayer:ActivityTheme_Black_BlendedLayout">
+	<style name="Proxima_Blended_Base" parent="SampleSkin">
+        <!-- Apply the SDK Blended appearance directly in the base skin theme.
+             Poweramp ignores selectable skin options until the skin is verified. -->
+        <item name="com.maxmpz.audioplayer:blendedLayoutSelected">true</item>
+        <item name="com.maxmpz.audioplayer:TopFitsNavigationBarView">@com.maxmpz.audioplayer:style/Blended_TopFitsNavigationBarView</item>
+        <item name="com.maxmpz.audioplayer:TopFitsNavigationBarView_scenes_non_main">@com.maxmpz.audioplayer:style/Blended_TopFitsNavigationBarView_scenes_non_main</item>
+        <item name="com.maxmpz.audioplayer:TopFitsNavigationBarView_scene_lyrics">@com.maxmpz.audioplayer:style/Blended_TopFitsNavigationBarView_scenes_non_main</item>
+        <item name="com.maxmpz.audioplayer:TopAABounds">@com.maxmpz.audioplayer:style/Blended_TopAABounds</item>
+        <item name="com.maxmpz.audioplayer:TopFitsStatusBarView">@com.maxmpz.audioplayer:style/Blended_TopFitsStatusBarView</item>
+        <item name="com.maxmpz.audioplayer:TopFitsStatusBarView_scenes_non_main">@com.maxmpz.audioplayer:style/Blended_TopFitsStatusBarView_scenes_non_main</item>
+        <item name="com.maxmpz.audioplayer:TopFitsStatusBarView_scene_lyrics">@com.maxmpz.audioplayer:style/Blended_TopFitsStatusBarView_scenes_non_main</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimary">#0B0D14</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#E60B0D14</item>
 		<item name="com.maxmpz.audioplayer:colorBgLessAlpha">#B30B0D14</item>
