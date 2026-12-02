@@ -1010,4 +1010,13 @@
     <style name="SilkTrackLine2_scene_header" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
     <style name="SilkTrackLine2_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1"><item name="android:textColor">#A7BCB8</item><item name="android:visibility">visible</item></style>
 
+
+    <!-- Aura: keep artist/album labels readable in multi-line library scenes. -->
+    <style name="AuraReadableTrackLine2_scene_small" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_small"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
+    <style name="AuraReadableTrackLine2_scene_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_zoomed"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
+    <style name="AuraReadableTrackLine2_scene_grid" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
+    <style name="AuraReadableTrackLine2_scene_grid_zoomed" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_grid_zoomed"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
+    <style name="AuraReadableTrackLine2_scene_header" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
+    <style name="AuraReadableTrackLine2_scene_header_1" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_1"><item name="android:textColor">#B8C0D4</item><item name="android:visibility">visible</item></style>
+
 </resources>
