@@ -102,11 +102,13 @@
     <style name="Onyx_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
         <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
         <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingLeft">30dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingRight">30dp</item>
-        <item name="android:layout_marginLeft">30dp</item>
-        <item name="android:layout_marginRight">30dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
+        <item name="android:layout_marginLeft">20dp</item>
+        <item name="android:layout_marginRight">20dp</item>
         <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMinSize">130sp</item>
         <item name="android:layout_marginBottom">130dp</item>
     </style>
 
@@ -120,9 +122,11 @@
     <style name="Onyx_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle2">
         <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
         <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingLeft">30dp</item>
-        <item name="com.maxmpz.audioplayer:aaPaddingRight">30dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
         <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMinSize">130sp</item>
         <item name="com.maxmpz.audioplayer:aaMaxXRotation">0</item>
         <item name="com.maxmpz.audioplayer:aaMaxYRotation">0</item>
         <item name="com.maxmpz.audioplayer:aaMaxZRotation">0</item>
@@ -136,19 +140,29 @@
     <style name="Onyx_HideArtworkMenu" parent="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">
         <item name="android:visibility">gone</item>
     </style>
+    <!-- The labels belong to the ListWidget item. Anchor them to its lower reserved
+         area so they never jump to the top edge of the cover. -->
     <style name="Onyx_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackTitle_scene_aa">
+        <item name="android:layout_width">match_parent</item>
         <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
         <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/line2</item>
         <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_marginBottom">6dp</item>
         <item name="android:gravity">center_horizontal</item>
         <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
         <item name="android:textColor">#F5F5F5</item>
         <item name="android:textStyle">bold</item>
     </style>
     <style name="Onyx_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackLine2_scene_aa">
+        <item name="android:layout_width">match_parent</item>
         <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
         <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
         <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_marginBottom">4dp</item>
         <item name="android:gravity">center_horizontal</item>
         <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
         <item name="android:textColor">#9E9E9E</item>
@@ -178,44 +192,74 @@
     </style>
 
     <!-- Keep all five transport positions inside the restored full-height seek/transport area. -->
+    <!-- All transport hit targets remain native SDK controls. Explicit transparent
+         backgrounds avoid scene-transition fallback circles on Build 1035. -->
     <style name="Onyx_TopPlay" parent="AAA_TopPlay">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopPlay_scene_playing" parent="AAA_TopPlay_scene_playing">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopPause" parent="AAA_TopPause">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopPause_scene_playing" parent="AAA_TopPause_scene_playing">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopRw" parent="AAA_TopRw">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopRw_scene_playing" parent="AAA_TopRw_scene_playing">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopFf" parent="AAA_TopFf">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
     <style name="Onyx_TopFf_scene_playing" parent="AAA_TopFf_scene_playing">
-        <item name="android:layout_marginBottom">24dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
     </style>
 
     <style name="Onyx_TopPrevCat" parent="AAA_TopPrevCat">
-        <item name="android:layout_marginBottom">24dp</item>
-        <item name="android:background">@android:color/transparent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
         <item name="android:drawable">@drawable/onyx_cat_dot</item>
-        <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
-        <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
+        <item name="com.maxmpz.audioplayer:drawableWidth">5dp</item>
+        <item name="com.maxmpz.audioplayer:drawableHeight">5dp</item>
     </style>
     <style name="Onyx_TopNextCat" parent="AAA_TopNextCat">
-        <item name="android:layout_marginBottom">24dp</item>
-        <item name="android:background">@android:color/transparent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
         <item name="android:drawable">@drawable/onyx_cat_dot</item>
-        <item name="com.maxmpz.audioplayer:drawableWidth">6dp</item>
-        <item name="com.maxmpz.audioplayer:drawableHeight">6dp</item>
+        <item name="com.maxmpz.audioplayer:drawableWidth">5dp</item>
+        <item name="com.maxmpz.audioplayer:drawableHeight">5dp</item>
     </style>
 
     <style name="Onyx_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
@@ -228,22 +272,29 @@
     <!-- Preserve Poweramp's bounded touch/transport region: it starts below the sub-AA row
          and ends at the navbar anchor, leaving the artwork area free for swipe-down navigation. -->
     <style name="Onyx_TopWaveseekLayout" parent="com.maxmpz.audioplayer:TopWaveseekLayout">
-        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/sub_aa_buttons</item>
+        <!-- Begin immediately below the square cover. aa_bounds includes the 130dp
+             reserved text/meta region, so the negative margin subtracts only that reserve.
+             SDK keeps this TransportFastLayout clickable; it does not overlap the cover. -->
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
         <item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item>
-        <item name="android:layout_marginTop">0dp</item>
+        <item name="android:layout_marginTop">-130dp</item>
         <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">false</item>
     </style>
     <style name="Onyx_Seek" parent="@android:style/Widget.Material.SeekBar">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">18dp</item>
         <item name="android:layout_marginLeft">22dp</item>
         <item name="android:layout_marginRight">22dp</item>
-        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginTop">16dp</item>
         <item name="android:paddingTop">6dp</item>
         <item name="android:paddingBottom">6dp</item>
         <item name="android:progressDrawable">@drawable/onyx_seekbar_progress</item>
         <item name="android:thumb">@android:color/transparent</item>
-        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+        <item name="android:splitTrack">false</item>
+        <item name="android:background">#00000000</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
     </style>
 
     <!-- Time labels sit immediately under the plain seekbar, independently of the transport controls. -->
@@ -325,9 +376,9 @@
         <item name="android:paddingBottom">4dp</item>
     </style>
     <style name="Onyx_TopMetaInfoLayout" parent="com.maxmpz.audioplayer:TopMetaInfoLayout">
-        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/line2</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
         <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
-        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:layout_marginTop">8dp</item>
         <item name="android:layout_marginBottom">0dp</item>
         <item name="android:layout_gravity">center_horizontal</item>
     </style>
