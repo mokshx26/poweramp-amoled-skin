@@ -157,9 +157,9 @@
         <item name="android:layout_height">24dp</item>
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_gravity">center_horizontal|bottom</item>
-        <item name="android:layout_marginLeft">44dp</item>
-        <item name="android:layout_marginRight">44dp</item>
-        <item name="android:layout_marginBottom">72dp</item>
+        <item name="android:layout_marginLeft">64dp</item>
+        <item name="android:layout_marginRight">64dp</item>
+        <item name="android:layout_marginBottom">58dp</item>
         <item name="android:paddingLeft">0dp</item>
         <item name="android:paddingRight">0dp</item>
         <item name="android:paddingTop">0dp</item>
