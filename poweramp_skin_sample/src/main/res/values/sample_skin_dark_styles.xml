@@ -67,6 +67,10 @@
         <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Onyx_TopMetaInfo</item>
         <item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Onyx_TopMetaInfoLayout</item>
         <item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Onyx_TopSubAAButtons</item>
+        <item name="com.maxmpz.audioplayer:TopShuffleButtonLayout">@style/AAA_TopShuffleButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopSleepTimerButtonLayout">@style/AAA_TopSleepTimerButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopRepeatButtonLayout">@style/AAA_TopRepeatButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopVisButtonLayout">@style/AAA_TopVisButtonLayout</item>
         <item name="com.maxmpz.audioplayer:TopPlay">@style/Onyx_TopPlay</item>
         <item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Onyx_TopPlay_scene_playing</item>
         <item name="com.maxmpz.audioplayer:TopPause">@style/Onyx_TopPause</item>
