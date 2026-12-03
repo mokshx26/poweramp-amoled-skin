@@ -10,8 +10,8 @@
         android:orientation="horizontal"
         android:layout_width="match_parent"
         android:layout_gravity="center_horizontal|bottom"
-        android:layout_marginLeft="44dp"
-        android:layout_marginRight="44dp"
+        android:layout_marginLeft="64dp"
+        android:layout_marginRight="64dp"
         w:param="@com.maxmpz.audioplayer:id/dsp_master_volume"
         w:updateMsgId="@com.maxmpz.audioplayer:id/msg_dsp_other_changed"
         w:linesBackground="false"
@@ -29,4 +29,52 @@
         w:scene_5="@com.maxmpz.audioplayer:id/scene_vis_temp_ui"
         w:scene_6="@com.maxmpz.audioplayer:id/scene_vis"
         android:visibility="invisible"/>
+
+    <!-- Low-volume speaker icon, aligned with the horizontal fader. -->
+    <ImageView
+        android:id="@+id/onyx_volume_low"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_gravity="bottom|left"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="58dp"
+        android:src="@drawable/onyx_volume_down"
+        android:tint="#8E8E8E"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"/>
+    <SceneParams
+        w:forId="@id/onyx_volume_low"
+        w:baseScene="defaultScene"
+        w:scene="@com.maxmpz.audioplayer:id/scene_lib"
+        w:scene_2="@com.maxmpz.audioplayer:id/scene_search"
+        w:scene_3="@com.maxmpz.audioplayer:id/scene_eq"
+        w:scene_4="@com.maxmpz.audioplayer:id/scene_vis_w_ui"
+        w:scene_5="@com.maxmpz.audioplayer:id/scene_vis_temp_ui"
+        w:scene_6="@com.maxmpz.audioplayer:id/scene_vis"
+        android:visibility="invisible"/>
+    <!-- High-volume speaker icon. -->
+    <ImageView
+        android:id="@+id/onyx_volume_high"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_gravity="bottom|right"
+        android:layout_marginRight="40dp"
+        android:layout_marginBottom="58dp"
+        android:src="@drawable/onyx_volume_up"
+        android:tint="#8E8E8E"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"/>
+    <SceneParams
+        w:forId="@id/onyx_volume_high"
+        w:baseScene="defaultScene"
+        w:scene="@com.maxmpz.audioplayer:id/scene_lib"
+        w:scene_2="@com.maxmpz.audioplayer:id/scene_search"
+        w:scene_3="@com.maxmpz.audioplayer:id/scene_eq"
+        w:scene_4="@com.maxmpz.audioplayer:id/scene_vis_w_ui"
+        w:scene_5="@com.maxmpz.audioplayer:id/scene_vis_temp_ui"
+        w:scene_6="@com.maxmpz.audioplayer:id/scene_vis"
+        android:visibility="invisible"/>
+
 </merge>
