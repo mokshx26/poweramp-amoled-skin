@@ -19,6 +19,15 @@
     />
 
     <skin
+        name="@string/skin_eclipse"
+        author="@string/skin_author"
+        description="@string/skin_eclipse_description"
+        style="@style/EclipseSkin"
+        forceGlobalOptions="false"
+        allowNewPadding="true"
+    />
+
+    <skin
         name="@string/skin_proxima"
         author="@string/skin_author"
         description="@string/skin_proxima_description"

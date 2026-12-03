@@ -129,4 +129,6 @@
     <string name="apply_onyx">Apply Onyx</string>
     <string name="apply_aura">Apply Aura</string>
     <string name="apply_riot">Apply Riot</string>
+    <string name="skin_eclipse">Eclipse</string>
+    <string name="skin_eclipse_description">Onyx's clean AMOLED layout with a darker blurred player backdrop and vivid pink library accents.</string>
 </resources>

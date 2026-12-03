@@ -417,4 +417,435 @@
         <item name="android:layout_marginLeft">4dp</item>
         <item name="android:layout_marginRight">4dp</item>
     </style>
+
+    <!-- Eclipse is an independent Onyx clone with player-only artwork ambience and pink library accents. -->
+    <style name="EclipseSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+        <item name="android:textColorPrimary">#F5F5F5</item>
+        <item name="android:textColorSecondary">#9E9E9E</item>
+        <item name="android:colorAccent">@color/eclipse_accent</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#FF000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#FF000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
+        <item name="com.maxmpz.audioplayer:colorShade">#C4000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgNavbar">#141414</item>
+        <item name="com.maxmpz.audioplayer:colorNavbarIcons">@color/eclipse_navbar_icons</item>
+        <item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">#787878</item>
+        <item name="com.maxmpz.audioplayer:colorPrimary">@color/eclipse_accent</item>
+        <item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Eclipse_NavbarSeekbar</item>
+        <item name="android:colorAccent">@color/eclipse_accent</item>
+        <item name="com.maxmpz.audioplayer:colorBgPlayerButton">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimary">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F5F5F5</item>
+        <item name="com.maxmpz.audioplayer:colorIconLessContrast">#9E9E9E</item>
+        <item name="com.maxmpz.audioplayer:colorIconDisabled">#555555</item>
+        <item name="com.maxmpz.audioplayer:colorStroke">#1EFFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">#2EFFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">@color/eclipse_accent</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#00000000</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">#2A2A2A</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">14dp</item>
+        <item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_marginLR">30dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_marginB">10dp</item>
+        <item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/merge_eclipse_volume</item>
+        <item name="com.maxmpz.audioplayer:TopMilk">@style/Eclipse_TopMilk</item>
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/Eclipse_TopListWidget</item>
+        <item name="com.maxmpz.audioplayer:TopAABounds">@style/Eclipse_TopAABounds</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Eclipse_ItemTrackAAImage_scene_aa</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle">@style/ReadableTrackTitle</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2">@style/ReadableTrackLine2</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Eclipse_ItemTrackTitle_scene_aa</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Eclipse_ItemTrackLine2_scene_aa</item>
+        <item name="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">@style/Eclipse_HideArtworkControl</item>
+        <item name="com.maxmpz.audioplayer:ItemLikeUnlikeLayout_scene_aa">@style/Eclipse_HideArtworkControl</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">@style/Eclipse_HideArtworkMenu</item>
+        <item name="com.maxmpz.audioplayer:TopWaveseek">@style/Eclipse_TopWaveseek</item>
+        <item name="com.maxmpz.audioplayer:TopWaveseekLayout">@style/Eclipse_TopWaveseekLayout</item>
+        <item name="com.maxmpz.audioplayer:TopWaveseekLayout_extraLayout">@layout/merge_eclipse_seekbar</item>
+        <item name="com.maxmpz.audioplayer:TopTrackElapsed">@style/Eclipse_TopTrackElapsed</item>
+        <item name="com.maxmpz.audioplayer:TopTrackElapsed_scene_playing">@style/Eclipse_TopTrackElapsed_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopTrackDuration">@style/Eclipse_TopTrackDuration</item>
+        <item name="com.maxmpz.audioplayer:TopTrackDuration_scene_playing">@style/Eclipse_TopTrackDuration_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/Eclipse_TopMetaInfo</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Eclipse_TopMetaInfoLayout</item>
+        <item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Eclipse_TopSubAAButtons</item>
+        <item name="com.maxmpz.audioplayer:TopShuffleButtonLayout">@style/AAA_TopShuffleButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopSleepTimerButtonLayout">@style/AAA_TopSleepTimerButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopRepeatButtonLayout">@style/AAA_TopRepeatButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopVisButtonLayout">@style/AAA_TopVisButtonLayout</item>
+        <item name="com.maxmpz.audioplayer:TopPlay">@style/Eclipse_TopPlay</item>
+        <item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Eclipse_TopPlay_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopPause">@style/Eclipse_TopPause</item>
+        <item name="com.maxmpz.audioplayer:TopPause_scene_playing">@style/Eclipse_TopPause_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopRw">@style/Eclipse_TopRw</item>
+        <item name="com.maxmpz.audioplayer:TopRw_scene_playing">@style/Eclipse_TopRw_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopFf">@style/Eclipse_TopFf</item>
+        <item name="com.maxmpz.audioplayer:TopFf_scene_playing">@style/Eclipse_TopFf_scene_playing</item>
+        <item name="com.maxmpz.audioplayer:TopPrevCat">@style/Eclipse_TopPrevCat</item>
+        <item name="com.maxmpz.audioplayer:TopNextCat">@style/Eclipse_TopNextCat</item>
+        
+        <item name="com.maxmpz.audioplayer:Navbar">@style/Eclipse_Navbar</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/Eclipse_Navbar_scene_navbar_1line_sheet</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/Eclipse_Navbar_scene_navbar_2lines</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark">@style/Eclipse_ItemTrackPlayingMark</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackPlayingMark_scenes_hidden">@style/ItemTrackPlayingMark_scenes_hidden</item>
+    </style>
+
+    <style name="Eclipse_NavbarSeekbar" parent="com.maxmpz.audioplayer:NavbarSeekbar">
+        <item name="android:progressDrawable">@drawable/eclipse_seekbar_progress</item>
+        <item name="android:thumb">@android:color/transparent</item>
+    </style>
+
+<style name="Eclipse_TopMilk" parent="com.maxmpz.audioplayer:TopMilk">
+        <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.45</item>
+        <item name="com.maxmpz.audioplayer:aaBlurSaturation">0.8</item>
+        <item name="com.maxmpz.audioplayer:aaBgColor">#000000</item>
+            <item name="com.maxmpz.audioplayer:aaBlurScaleSize">32</item>
+        <item name="com.maxmpz.audioplayer:aaBlurPinLight">0.15</item>
+        <item name="com.maxmpz.audioplayer:aaBlurDarken">0.78</item>
+    </style>
+
+<style name="Eclipse_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
+        <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
+        <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
+        <item name="android:layout_marginLeft">20dp</item>
+        <item name="android:layout_marginRight">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMinSize">130sp</item>
+        <item name="android:layout_marginBottom">130dp</item>
+    </style>
+
+<style name="Eclipse_ItemTrackAAImage_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa"/>
+    <style name="Eclipse_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+        <item name="com.maxmpz.audioplayer:listMilkMode">none</item>
+        <item name="com.maxmpz.audioplayer:listSubstyle">@style/Eclipse_ListSubstyle</item>
+        <item name="com.maxmpz.audioplayer:aaPosAnimTime">420</item>
+        <item name="com.maxmpz.audioplayer:aaPosSettleAnimTime">420</item>
+    </style>
+
+<style name="Eclipse_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle2">
+        <item name="com.maxmpz.audioplayer:aaItemRatio">100%</item>
+        <item name="com.maxmpz.audioplayer:aaMarginTop">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingLeft">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingRight">20dp</item>
+        <item name="com.maxmpz.audioplayer:aaPaddingBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMarginBottom">130dp</item>
+        <item name="com.maxmpz.audioplayer:aaMinSize">130sp</item>
+        <item name="com.maxmpz.audioplayer:aaMaxXRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">1</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">1</item>
+    </style>
+
+<style name="Eclipse_HideArtworkControl">
+        <item name="android:visibility">gone</item>
+    </style>
+
+<style name="Eclipse_HideArtworkMenu" parent="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">
+        <item name="android:visibility">gone</item>
+    </style>
+
+<style name="Eclipse_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackTitle_scene_aa">
+        <item name="android:layout_width">match_parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/line2</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+        <item name="android:textColor">#F5F5F5</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+<style name="Eclipse_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:Alt_TrackLabelsCentered_ItemTrackLine2_scene_aa">
+        <item name="android:layout_width">match_parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+        <item name="android:textColor">#9E9E9E</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+<style name="Eclipse_VolumeKnob" parent="SampleSkin_mainLinearVolumeKnob_horiz">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="com.maxmpz.audioplayer:labelBackground">@null</item>
+        <item name="android:textColor">#00000000</item>
+        <item name="com.maxmpz.audioplayer:thumb">@drawable/eclipse_vol_thumb_tiny</item>
+        <item name="com.maxmpz.audioplayer:thumbWidth">8dp</item>
+        <item name="com.maxmpz.audioplayer:thumbHeight">8dp</item>
+        <item name="com.maxmpz.audioplayer:colorKnob">#E91E63</item>
+        <item name="com.maxmpz.audioplayer:colorKnobIndicator">#E91E63</item>
+    </style>
+
+<style name="Eclipse_TopPlay" parent="AAA_TopPlay">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopPlay_scene_playing" parent="AAA_TopPlay_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopPause" parent="AAA_TopPause">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopPause_scene_playing" parent="AAA_TopPause_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopRw" parent="AAA_TopRw">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopRw_scene_playing" parent="AAA_TopRw_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopFf" parent="AAA_TopFf">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopFf_scene_playing" parent="AAA_TopFf_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+<style name="Eclipse_TopPrevCat" parent="AAA_TopPrevCat">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:drawable">@drawable/eclipse_cat_dot</item>
+        <item name="com.maxmpz.audioplayer:drawableWidth">5dp</item>
+        <item name="com.maxmpz.audioplayer:drawableHeight">5dp</item>
+    </style>
+
+<style name="Eclipse_TopNextCat" parent="AAA_TopNextCat">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+        <item name="android:layout_marginBottom">100dp</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:drawable">@drawable/eclipse_cat_dot</item>
+        <item name="com.maxmpz.audioplayer:drawableWidth">5dp</item>
+        <item name="com.maxmpz.audioplayer:drawableHeight">5dp</item>
+    </style>
+
+<style name="Eclipse_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
+        <item name="android:enabled">false</item>
+        <item name="android:visibility">gone</item>
+        <item name="com.maxmpz.audioplayer:applyScene">false</item>
+    </style>
+
+<style name="Eclipse_TopWaveseekLayout" parent="com.maxmpz.audioplayer:TopWaveseekLayout">
+        <!-- Begin immediately below the square cover. aa_bounds includes the 130dp
+             reserved text/meta region, so the negative margin subtracts only that reserve.
+             SDK keeps this TransportFastLayout clickable; it does not overlap the cover. -->
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item>
+        <item name="android:layout_marginTop">-130dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">false</item>
+    </style>
+
+<style name="Eclipse_Seek" parent="@android:style/Widget.Material.SeekBar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:layout_marginLeft">22dp</item>
+        <item name="android:layout_marginRight">22dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:progressDrawable">@drawable/eclipse_seekbar_progress</item>
+        <item name="android:thumb">@android:color/transparent</item>
+        <item name="android:splitTrack">false</item>
+        <item name="android:background">#00000000</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+    </style>
+
+<style name="Eclipse_TopTrackElapsed" parent="AAA_TopTrackElapsed">
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginLeft">22dp</item>
+        <item name="android:layout_marginRight">0dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textColor">#858585</item>
+        <item name="android:textSize">11dp</item>
+        <item name="android:scaleX">1</item>
+        <item name="android:scaleY">1</item>
+        <item name="com.maxmpz.audioplayer:scale">1</item>
+    </style>
+
+<style name="Eclipse_TopTrackElapsed_scene_playing" parent="AAA_TopTrackElapsed_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginLeft">22dp</item>
+        <item name="android:layout_marginRight">0dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textColor">#858585</item>
+        <item name="android:textSize">11dp</item>
+        <item name="com.maxmpz.audioplayer:scale">1</item>
+    </style>
+
+<style name="Eclipse_TopTrackDuration" parent="AAA_TopTrackDuration">
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginLeft">0dp</item>
+        <item name="android:layout_marginRight">22dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textColor">#858585</item>
+        <item name="android:textSize">11dp</item>
+        <item name="android:scaleX">1</item>
+        <item name="android:scaleY">1</item>
+        <item name="com.maxmpz.audioplayer:scale">1</item>
+    </style>
+
+<style name="Eclipse_TopTrackDuration_scene_playing" parent="AAA_TopTrackDuration_scene_playing">
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/seekbar</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginLeft">0dp</item>
+        <item name="android:layout_marginRight">22dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textColor">#858585</item>
+        <item name="android:textSize">11dp</item>
+        <item name="com.maxmpz.audioplayer:scale">1</item>
+    </style>
+
+<style name="Eclipse_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
+        <item name="com.maxmpz.audioplayer:lineBackground">@drawable/eclipse_meta_pill</item>
+        <item name="android:textColor">#9E9E9E</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+<style name="Eclipse_TopMetaInfoLayout" parent="com.maxmpz.audioplayer:TopMetaInfoLayout">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+        <item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+    </style>
+
+<style name="Eclipse_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
+        <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/meta_info_layout</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+        <item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+    </style>
+
+<style name="Eclipse_Navbar" parent="com.maxmpz.audioplayer:Navbar">
+        <item name="android:background">@drawable/eclipse_floating_navbar_bg</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+<style name="Eclipse_Navbar_scene_navbar_1line_sheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">
+        <item name="android:background">@drawable/eclipse_floating_navbar_bg</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+<style name="Eclipse_Navbar_scene_navbar_2lines" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">
+        <item name="android:background">@drawable/eclipse_floating_navbar_bg</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+<style name="Eclipse_ItemTrackPlayingMark" parent="com.maxmpz.audioplayer:ItemTrackPlayingMark">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/eclipse_playing_row_card</item>
+        <item name="android:translationZ">0dp</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:layout_marginLeft">4dp</item>
+        <item name="android:layout_marginRight">4dp</item>
+    </style>
 </resources>
