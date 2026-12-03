@@ -169,15 +169,13 @@
         <item name="android:textStyle">normal</item>
     </style>
 
+    <!-- DSP fader is a weighted child of the single speaker/fader row. The row owns
+         all positioning so the two speaker endpoints cannot drift onto the navbar. -->
     <style name="Onyx_VolumeKnob" parent="SampleSkin_mainLinearVolumeKnob_horiz">
-        <item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
-        <item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item>
+        <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">24dp</item>
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_gravity">center_horizontal|bottom</item>
-        <item name="android:layout_marginLeft">64dp</item>
-        <item name="android:layout_marginRight">64dp</item>
-        <item name="android:layout_marginBottom">58dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_gravity">center_vertical</item>
         <item name="android:paddingLeft">0dp</item>
         <item name="android:paddingRight">0dp</item>
         <item name="android:paddingTop">0dp</item>
